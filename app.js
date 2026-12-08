@@ -7,6 +7,7 @@
       "nav.playground": "02 / 交互视窗",
       "nav.principles": "03 / 设计原则",
       "nav.architecture": "04 / 技术体系",
+      "nav.contact": "联系我",
       "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
       "hero.title": "本地优先的 AI 体系，<br />让一切<em>可组合</em>、可验证、可追溯。",
       "hero.lead":
@@ -60,6 +61,7 @@
       "nav.playground": "02 / Inspector",
       "nav.principles": "03 / Principles",
       "nav.architecture": "04 / Architecture",
+      "nav.contact": "Contact",
       "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
       "hero.title": "Local-first AI tools.<br /><em>Composable</em>, verifiable, traceable.",
       "hero.lead":
