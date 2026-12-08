@@ -61,7 +61,7 @@
       "nav.playground": "02 / Inspector",
       "nav.principles": "03 / Principles",
       "nav.architecture": "04 / Architecture",
-      "nav.contact": "Contact",
+      "nav.contact": "CONTACT",
       "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
       "hero.title": "Local-first AI tools.<br /><em>Composable</em>, verifiable, traceable.",
       "hero.lead":
