@@ -53,7 +53,8 @@
       "footer.desc": "MindAxis（灵枢）是一个构建本地优先 AI 工具矩阵的开源组织。",
       "footer.projects": "Components",
       "footer.resources": "Index",
-      "footer.community": "Community"
+      "footer.contact": "联系作者 · Contact",
+      "footer.wechat": "微信 · yyl123456-"
     },
     en: {
       "nav.suite": "01 / Suite",
@@ -106,7 +107,8 @@
       "footer.desc": "MindAxis is an open-source collective building local-first AI tools.",
       "footer.projects": "Components",
       "footer.resources": "Index",
-      "footer.community": "Community"
+      "footer.contact": "Contact",
+      "footer.wechat": "WeChat · yyl123456-"
     }
   };
 
@@ -470,6 +472,27 @@
           await navigator.clipboard.writeText(text);
           copyBtn.textContent = "COPIED";
           setTimeout(() => (copyBtn.textContent = "COPY"), 1500);
+        } catch (_) {}
+      });
+    }
+
+    const wechatTrigger = document.getElementById("wechat-trigger");
+    const wechatModal = document.getElementById("wechat-modal");
+    const wechatClose = document.getElementById("wechat-close");
+    if (wechatTrigger && wechatModal) {
+      const closeModal = () => wechatModal.classList.remove("open");
+      wechatTrigger.addEventListener("click", () => wechatModal.classList.add("open"));
+      if (wechatClose) wechatClose.addEventListener("click", closeModal);
+      wechatModal.addEventListener("click", (e) => { if (e.target === wechatModal) closeModal(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+    }
+    const copyWechatBtn = document.getElementById("copy-wechat-btn");
+    if (copyWechatBtn) {
+      copyWechatBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("yyl123456-");
+          copyWechatBtn.textContent = currentLang === "zh" ? "已复制 ✓" : "Copied ✓";
+          setTimeout(() => (copyWechatBtn.textContent = currentLang === "zh" ? "复制微信号" : "Copy ID"), 1500);
         } catch (_) {}
       });
     }

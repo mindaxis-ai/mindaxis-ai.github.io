@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://mindaxis-ai.pages.dev/" />
   <meta name="theme-color" content="#f6f4ef" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="styles.css?v=20261210" />
+  <link rel="stylesheet" href="styles.css?v=20261211" />
 </head>
 <body>
   <div class="frame">
@@ -369,11 +369,12 @@
         </div>
 
         <div>
-          <h4 data-i18n="footer.community">Community</h4>
+          <h4 data-i18n="footer.contact">联系作者 · Contact</h4>
           <ul>
-            <li><a href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
-            <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/issues" target="_blank" rel="noopener noreferrer">Issues &amp; RFCs</a></li>
-            <li><a href="https://github.com/yusanwen-code" target="_blank" rel="noopener noreferrer">@yusanwen-code</a></li>
+            <li><button class="contact-link-btn" id="wechat-trigger" type="button" data-i18n="footer.wechat">微信 · yyl123456-</button></li>
+            <li><a href="mailto:yaodawang6@foxmail.com">yaodawang6@foxmail.com</a></li>
+            <li><a href="https://github.com/yusanwen-code" target="_blank" rel="noopener noreferrer">GitHub · @yusanwen-code ↗</a></li>
+            <li><a href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">MindAxis Org ↗</a></li>
           </ul>
         </div>
       </div>
@@ -385,6 +386,23 @@
     </footer>
   </div>
 
-  <script src="app.js?v=20261208" charset="UTF-8"></script>
+  <div class="qr-modal" id="wechat-modal" role="dialog" aria-modal="true" aria-labelledby="wechat-modal-title">
+    <div class="qr-card">
+      <div class="qr-card-head">
+        <span id="wechat-modal-title">WECHAT / 微信联系</span>
+        <button class="qr-close" id="wechat-close" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="qr-card-body">
+        <img class="qr-img" src="https://github.com/yusanwen-code/Taixuan-Sutra/raw/main/About/image.png" alt="作者微信二维码" loading="lazy" />
+        <p class="qr-note">微信号：<strong>yyl123456-</strong></p>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <button class="btn btn-outline" id="copy-wechat-btn" type="button" style="height:34px;padding:0 14px;font-size:12px;">复制微信号</button>
+          <a class="qr-fallback" href="https://github.com/yusanwen-code/Taixuan-Sutra/raw/main/About/image.png" target="_blank" rel="noopener noreferrer">查看原图 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261211" charset="UTF-8"></script>
 </body>
 </html>
