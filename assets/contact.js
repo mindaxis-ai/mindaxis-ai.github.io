@@ -4,8 +4,8 @@
   const PHONE_NUM = ["175", "3814", "7716"].join("");
   const PHONE_FMT = ["175", "3814", "7716"].join("-");
   const EMAIL_ADDR = ["yaodawang6", "foxmail.com"].join("@");
-  const QR_URL = "https://github.com/yusanwen-code/Taixuan-Sutra/raw/main/About/image.png"\;
-  const GH_URL = "https://github.com/yusanwen-code"\;
+  const QR_URL = "https://github.com/yusanwen-code/Taixuan-Sutra/raw/main/About/image.png";
+  const GH_URL = "https://github.com/yusanwen-code";
 
   function buildModal() {
     let modal = document.getElementById("contact-modal");
