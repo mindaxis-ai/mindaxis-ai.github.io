@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- The Apothecary (百草堂) Minimalist Ink Herb Sprout -->
+  <!-- Ground Stroke -->
+  <path d="M 83 162 Q 97 158 111 161 Q 97 162 83 162 Z" fill="#111110"/>
+  <!-- Tall Arching Center Blade -->
+  <path
+    d="M 101 160 C 92 145, 90 124, 93 102 C 96 79, 107 58, 121 40 C 110 59, 101 80, 98 103 C 96 123, 98 144, 105 160 Z"
+    fill="#111110"
+  />
+  <!-- Left Curving Shoot -->
+  <path
+    d="M 93 122 C 89 108, 79 98, 63 94 C 77 101, 86 111, 92 126 Z"
+    fill="#111110"
+  />
+  <!-- Right Curving Shoot -->
+  <path
+    d="M 96 144 C 100 123, 114 106, 136 105 C 117 110, 104 126, 99 148 Z"
+    fill="#111110"
+  />
+</svg>

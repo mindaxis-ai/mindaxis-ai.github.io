@@ -7,7 +7,7 @@
   <title>Alchemy Furnace · 炼丹炉 — MindAxis 灵枢</title>
   <meta name="description" content="Alchemy Furnace（炼丹炉）是 MindAxis（灵枢）旗下的本地优先 AI 人格与 Skill 组合桌面工作台。" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
-  <link rel="stylesheet" href="../styles.css?v=20261208" />
+  <link rel="stylesheet" href="../styles.css?v=20261210" />
 </head>
 <body>
   <div class="frame">
@@ -59,11 +59,14 @@
         </div>
 
         <aside class="hero-aside">
-          <div class="aside-logo-stage" style="padding:36px;">
-            <div style="text-align:center;">
-              <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.14em;color:var(--seal);margin-bottom:10px;">COMPONENT 01 / ACTIVE</div>
-              <div style="font-family:var(--font-serif);font-size:52px;font-weight:600;line-height:1.1;color:var(--ink);">炼丹炉</div>
-              <div style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-top:10px;">ALCHEMY FURNACE</div>
+          <div class="aside-logo-stage">
+            <div class="component-stage-wrap">
+              <img src="../assets/alchemy-furnace.svg" alt="Alchemy Furnace 炼丹炉矢量徽章" class="component-emblem" />
+              <div class="component-stage-cn">炼丹炉</div>
+            </div>
+            <div class="aside-caption">
+              <span>ALCHEMY FURNACE</span>
+              <span>01 / ACTIVE</span>
             </div>
           </div>
           <div class="aside-meta">
@@ -212,10 +215,13 @@
         <a href="../" style="font-family:var(--font-mono);font-size:11.5px;color:var(--seal);">返回 MindAxis 灵枢首页 →</a>
       </div>
 
-      <section class="eco-grid" style="grid-template-columns: repeat(2, 1fr);">
+      <section class="eco-grid eco-grid-2">
         <article class="eco-cell">
           <div>
-            <div class="eco-status">02 / IN PLANNING</div>
+            <div class="eco-head">
+              <div class="eco-status">02 / IN PLANNING</div>
+              <img class="eco-mark" src="../assets/the-apothecary.svg" alt="The Apothecary 百草堂矢量徽章" />
+            </div>
             <div class="eco-title">The Apothecary</div><div class="eco-cn">百草堂</div>
             <p class="eco-desc">准备行为数据集，在本地微调模型，再用独立样本验证模型学到了什么。</p>
           </div>
@@ -223,7 +229,10 @@
         </article>
         <article class="eco-cell">
           <div>
-            <div class="eco-status">03 / IN PLANNING</div>
+            <div class="eco-head">
+              <div class="eco-status">03 / IN PLANNING</div>
+              <img class="eco-mark" src="../assets/the-archive.svg" alt="The Archive 藏经阁矢量徽章" />
+            </div>
             <div class="eco-title">The Archive</div><div class="eco-cn">藏经阁</div>
             <p class="eco-desc">查询本地私有文档，并从回答里的每一处引用直接回溯到原文段落。</p>
           </div>
