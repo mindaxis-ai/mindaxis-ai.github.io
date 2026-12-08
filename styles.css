@@ -981,17 +981,41 @@ a {
 .eco-grid-2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 1024px) { .eco-grid-2 { grid-template-columns: 1fr; } }
 
-/* Contact Link Button & WeChat QR Editorial Modal */
-.contact-link-btn {
-  background: none;
-  border: none;
-  padding: 0;
-  font: inherit;
-  color: var(--ink-soft);
-  cursor: pointer;
-  text-align: left;
+/* Contact Icon Row & WeChat QR Editorial Modal */
+.contact-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
 }
-.contact-link-btn:hover { color: var(--seal); }
+.icon-chip {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+.icon-chip:hover {
+  border-color: var(--seal);
+  color: var(--seal);
+  background: var(--paper-white);
+}
+.icon-chip svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+.contact-feedback {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--seal);
+  min-height: 16px;
+}
 .qr-modal {
   position: fixed;
   inset: 0;

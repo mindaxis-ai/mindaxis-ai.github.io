@@ -53,8 +53,7 @@
       "footer.desc": "MindAxis（灵枢）是一个构建本地优先 AI 工具矩阵的开源组织。",
       "footer.projects": "Components",
       "footer.resources": "Index",
-      "footer.contact": "联系作者 · Contact",
-      "footer.wechat": "微信 · yyl123456-"
+      "footer.contact": "联系 · Contact"
     },
     en: {
       "nav.suite": "01 / Suite",
@@ -107,8 +106,7 @@
       "footer.desc": "MindAxis is an open-source collective building local-first AI tools.",
       "footer.projects": "Components",
       "footer.resources": "Index",
-      "footer.contact": "Contact",
-      "footer.wechat": "WeChat · yyl123456-"
+      "footer.contact": "Contact"
     }
   };
 
@@ -476,6 +474,11 @@
       });
     }
 
+    const wxId = ["yyl", "123456-"].join("");
+    const mailAddr = ["yaodawang6", "foxmail.com"].join("@");
+    const wxLabel = document.getElementById("wechat-id-label");
+    if (wxLabel) wxLabel.textContent = wxId;
+
     const wechatTrigger = document.getElementById("wechat-trigger");
     const wechatModal = document.getElementById("wechat-modal");
     const wechatClose = document.getElementById("wechat-close");
@@ -490,10 +493,24 @@
     if (copyWechatBtn) {
       copyWechatBtn.addEventListener("click", async () => {
         try {
-          await navigator.clipboard.writeText("yyl123456-");
+          await navigator.clipboard.writeText(wxId);
           copyWechatBtn.textContent = currentLang === "zh" ? "已复制 ✓" : "Copied ✓";
           setTimeout(() => (copyWechatBtn.textContent = currentLang === "zh" ? "复制微信号" : "Copy ID"), 1500);
         } catch (_) {}
+      });
+    }
+    const emailTrigger = document.getElementById("email-trigger");
+    const feedbackEl = document.getElementById("contact-feedback");
+    if (emailTrigger) {
+      emailTrigger.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(mailAddr);
+          if (feedbackEl) {
+            feedbackEl.textContent = currentLang === "zh" ? "已复制邮箱，可直接粘贴联系" : "Email copied to clipboard";
+            setTimeout(() => (feedbackEl.textContent = ""), 2600);
+          }
+        } catch (_) {}
+        window.location.href = "mailto:" + mailAddr;
       });
     }
 
