@@ -499,6 +499,22 @@
         } catch (_) {}
       });
     }
+    const phoneNum = ["175", "3814", "7716"].join("");
+    const phoneDisplay = ["175", "3814", "7716"].join("-");
+    const phoneTrigger = document.getElementById("phone-trigger");
+    if (phoneTrigger) {
+      phoneTrigger.addEventListener("click", async () => {
+        const fb = document.getElementById("contact-feedback");
+        try {
+          await navigator.clipboard.writeText(phoneNum);
+          if (fb) {
+            fb.textContent = currentLang === "zh" ? ("已复制电话：" + phoneDisplay) : ("Phone copied: " + phoneDisplay);
+            setTimeout(() => (fb.textContent = ""), 3000);
+          }
+        } catch (_) {}
+        window.location.href = "tel:" + phoneNum;
+      });
+    }
     const emailTrigger = document.getElementById("email-trigger");
     const feedbackEl = document.getElementById("contact-feedback");
     if (emailTrigger) {
