@@ -3,122 +3,108 @@
 
   const I18N = {
     zh: {
-      "nav.playground": "01 / 炼丹实验台",
-      "nav.capabilities": "02 / 核心能力",
-      "nav.architecture": "03 / 工程架构",
-      "nav.ecosystem": "04 / 开源版图",
-      "hero.kicker": "OPEN SOURCE PERSONA RESEARCH · LOCAL-FIRST",
-      "hero.title": "让 AI 不止于回答，<br />而成为<em>可演化</em>的灵魂。",
+      "nav.suite": "01 / 核心组件",
+      "nav.playground": "02 / 交互视窗",
+      "nav.principles": "03 / 设计原则",
+      "nav.architecture": "04 / 技术体系",
+      "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
+      "hero.title": "本地优先的 AI 体系，<br />让一切<em>可组合</em>、可验证、可追溯。",
       "hero.lead":
-        "MindAxis（灵枢）是一个探索下一代 AI 人格系统与多智能体涌现的开源组织。我们将语言节奏、价值取向与思维习惯抽象为可组合、可追溯的「金丹」，在本地构建真正鲜活的数字个体。",
-      "hero.ctaPrimary": "探索炼丹炉 Alchemy Furnace",
-      "hero.ctaSecondary": "进入交互实验台",
-      "play.heading": "炼丹实验台 · 人格融合与冲突显影",
-      "play.note": "DRAG RATIO TO OBSERVE EMERGENT CADENCE",
-      "play.presetsLabel": "SPECIMENS / 融合样本",
-      "play.mixerLabel": "RATIO INSTRUMENT / 权重配比",
-      "play.conflictLabel": "TENSION LOG / 冲突观测",
-      "play.topicLabel": "PROMPT:",
-      "cap.heading": "核心能力 · 面向长期演化的人格工程",
-      "cap.c1.title": "金丹炼制与女娲蒸馏",
-      "cap.c1.desc":
-        "金丹不是一句空泛的风格形容词，而是可编辑的结构化语言配方：记录常用词、句式节奏、判断习惯、反感表达、知识偏好与边界。既可手工精雕，也能通过女娲蒸馏从已有文本提炼可审阅草稿。",
-      "cap.c2.title": "道人府：活体角色塑造",
-      "cap.c2.desc":
-        "为每位道人独立配置身份、基础性格、头像、模型与记忆设置。服丹时自由指定权重与先后顺序，系统将基础人格与绑定金丹合成为持续演化的运行时规则。",
-      "cap.c3.title": "人格融合与冲突显影",
-      "cap.c3.desc":
-        "多枚金丹并非机械拼接提示词，而是按权重和顺序生成全新行为规则，并主动标注句式长短、确定性、幽默方式与价值判断矛盾，让角色混搭成为可观察的实验过程。",
-      "cap.c4.title": "对谈与围炉论道",
-      "cap.c4.desc":
-        "支持一对一长期陪伴对话，也支持邀请多个道人围坐同一间房围绕共同议题交锋。不同经验与说话方式带来的误解、反驳、接话与共鸣，都会沉淀为下一次创作的材料。",
-      "cap.c5.title": "可追溯的演化血统",
-      "cap.c5.desc":
-        "金丹、丹方版本、服用记录与融合来源均可完整回溯，如同人格世界的版本控制。金丹可作为消耗品吸收，同时永久留存已吸收能力与历史脉络。",
-      "cap.c6.title": "本地优先与数据主权",
-      "cap.c6.desc":
-        "基于 Wails 原生桌面运行于 macOS（Apple Silicon / Intel）与 Windows x64。数据默认存于本地 SQLite，API Key 加密保存，自由接入任意 OpenAI 兼容接口或本地模型。",
-      "arch.heading": "工程架构 · 轻量原生桌面与解耦合成管线",
-      "arch.l1.name": "交互界面层 · Studio UI",
-      "arch.l1.desc": "丹房编辑、道人府管理、融合血统图谱与围炉论道对话流",
-      "arch.l2.name": "桌面与业务编排层 · Native Core",
-      "arch.l2.desc": "跨平台原生外壳、版本追踪、加密密钥库与本地 SQLite 持久化",
-      "arch.l3.name": "人格合成引擎 · Synthesis Engine",
-      "arch.l3.desc": "女娲文本蒸馏、加权丹方融合、冲突检测与行为规则涌现",
-      "arch.l4.name": "模型网关层 · Model Gateway",
-      "arch.l4.desc": "统一接入 OpenAI 兼容接口、DeepSeek、Claude 及本地 Ollama",
-      "eco.heading": "开源版图 · MindAxis 组织生态",
-      "eco.r1.desc":
-        "本地优先 AI 人格塑造桌面工作台。以金丹炼制、道人塑造、加权融合与围炉论道为核心，提供 macOS 与 Windows 安装包。",
-      "eco.r2.desc":
-        "打通社区 Agent Skill 与金丹配方格式，支持将外部提示词工程与互联网人物语料一键导入并蒸馏为可复用金丹。",
-      "eco.r3.desc":
-        "探索跨模型、跨框架的可移植人格描述与演化血统规范，让精心养成的数字个体不再被绑定在单一平台。",
-      "cta.title": "造一尊丹炉，让原本不会相遇的灵魂在此围炉夜话。",
-      "cta.download": "下载桌面安装包 →",
-      "cta.star": "GitHub Star",
-      "footer.desc": "MindAxis（灵枢）是一个本地优先的开源 AI 人格研究与工程组织。",
-      "footer.projects": "Projects",
+        "MindAxis（灵枢）是一个构建本地优先 AI 工具的开源组织。围绕「能力与人格组合、本地微调验证、私有知识溯源」三条主线，打造 Alchemy Furnace、The Apothecary 与 The Archive 三大独立又协同的开源组件。",
+      "hero.ctaPrimary": "探索三大核心组件",
+      "hero.ctaSecondary": "浏览 GitHub 组织 ↗",
+      "suite.heading": "灵枢三大核心组件 · The MindAxis Suite",
+      "suite.m1.desc":
+        "组合、运行并观测可复用的 AI Skill 与 Agent 人格。把不同角色的能力与语言模式沉淀为结构化配方，记录融合过程，并让融合结果可独立调用。",
+      "suite.m2.desc":
+        "准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。",
+      "suite.m3.desc":
+        "面向本地私有文档的知识检索与问答组件，每一条回答都附带可见来源，点击引用即可直接回溯到原文段落进行核验。",
+      "play.heading": "组件交互视窗 · Suite Inspector",
+      "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
+      "play.moduleLabel": "MODULES / 选择灵枢组件",
+      "play.conflictLabel": "OBSERVABILITY / 可观测输出",
+      "play.topicLabel": "CASE:",
+      "prin.heading": "灵枢设计原则 · Engineering Principles",
+      "prin.p1.title": "本地优先与数据主权",
+      "prin.p1.desc":
+        "灵枢的所有组件均以本地运行为第一前提。文档、行为数据集、人格配方与 API 密钥默认留在用户本机，不绑定云端黑盒，自由接入任意 OpenAI 兼容或本地开源模型。",
+      "prin.p2.title": "结构化与可组合",
+      "prin.p2.desc":
+        "无论是炼丹炉中的 Skill / 人格配方、The Apothecary 的行为样本集，还是 The Archive 的文档索引，皆以清晰开放的结构组织，支持跨任务复用与独立调用。",
+      "prin.p3.title": "可观测与可验证",
+      "prin.p3.desc":
+        "拒绝玄学调参。融合时的风格冲突、本地微调前后的行为对照、知识问答背后的原文引用，全部显性化呈现，让每一次 AI 行为变化都能被检验。",
+      "prin.p4.title": "全链路可追溯",
+      "prin.p4.desc":
+        "从原始文档片段、微调样本修正记录，到多配方融合血统与版本历史，每一步演化均有迹可循，随时回滚与复现。",
+      "arch.heading": "统一技术体系 · Shared Local Architecture",
+      "arch.l1.name": "交互工作台层 · Studio Interfaces",
+      "arch.l1.desc": "面向创作者与工程师的本地桌面界面，统一呈现组合、对照与引用溯源",
+      "arch.l2.name": "确定性编排与存储层 · Local Core",
+      "arch.l2.desc": "版本血统追踪、加密密钥管理、本地 SQLite 与文档索引持久化",
+      "arch.l3.name": "模型与数据引擎层 · AI Runtime",
+      "arch.l3.desc": "配方合成与冲突检测、本地微调评测管线、原文级语义检索",
+      "arch.l4.name": "开放模型网关层 · Model Gateway",
+      "arch.l4.desc": "协议无关接入本地开源模型（Ollama / vLLM）及任意 OpenAI 兼容接口",
+      "cta.title": "把 AI 的能力组合、模型微调与知识溯源，重新交还给本地。",
+      "cta.org": "访问 MindAxis GitHub →",
+      "cta.download": "试用炼丹炉桌面版",
+      "footer.desc": "MindAxis（灵枢）是一个构建本地优先 AI 工具矩阵的开源组织。",
+      "footer.projects": "Components",
       "footer.resources": "Index",
       "footer.community": "Community"
     },
     en: {
-      "nav.playground": "01 / Lab",
-      "nav.capabilities": "02 / Primitives",
-      "nav.architecture": "03 / Architecture",
-      "nav.ecosystem": "04 / Ecosystem",
-      "hero.kicker": "OPEN SOURCE PERSONA RESEARCH · LOCAL-FIRST",
-      "hero.title": "Beyond static prompts.<br /><em>Living</em> digital minds.",
+      "nav.suite": "01 / Suite",
+      "nav.playground": "02 / Inspector",
+      "nav.principles": "03 / Principles",
+      "nav.architecture": "04 / Architecture",
+      "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
+      "hero.title": "Local-first AI tools.<br /><em>Composable</em>, verifiable, traceable.",
       "hero.lead":
-        "MindAxis is an open-source collective researching composable AI persona systems and multi-agent emergence. We abstract speech cadence, values, and reasoning into traceable Elixirs—crafted and evolved locally.",
-      "hero.ctaPrimary": "Explore Alchemy Furnace",
-      "hero.ctaSecondary": "Open Persona Lab",
-      "play.heading": "Persona Lab · Weighted Fusion & Tension Analysis",
-      "play.note": "DRAG RATIO TO OBSERVE EMERGENT CADENCE",
-      "play.presetsLabel": "SPECIMENS",
-      "play.mixerLabel": "RATIO INSTRUMENT",
-      "play.conflictLabel": "TENSION LOG",
-      "play.topicLabel": "PROMPT:",
-      "cap.heading": "System Primitives · Engineering Living Personas",
-      "cap.c1.title": "Elixir Refining & Nuwa Distillation",
-      "cap.c1.desc":
-        "An Elixir is an editable language recipe capturing lexical anchors, rhythm, judgment habits, taboos, and examples. Author manually or distill structured drafts from raw text via Nuwa.",
-      "cap.c2.title": "Persona Hall (道人府)",
-      "cap.c2.desc":
-        "Configure each Agent with identity, base temperament, model routing, and persistent memory. Bind multiple Elixirs by weight and sequence to synthesize living runtime behavior.",
-      "cap.c3.title": "Weighted Fusion & Conflict Surfacing",
-      "cap.c3.desc":
-        "Rather than concatenating prompts, fusion generates new behavioral rules while surfacing tensions in sentence length, certainty, humor, and values.",
-      "cap.c4.title": "1-on-1 Dialogue & Fireside Roundtable",
-      "cap.c4.desc":
-        "Converse deeply with a single persona or gather contrasting minds in one salon where friction, banter, and unexpected resonance become raw material for creation.",
-      "cap.c5.title": "Traceable Evolution Lineage",
-      "cap.c5.desc":
-        "Every recipe revision, ingestion log, and fusion ancestry is tracked like Git history—preserving absorbed capabilities and full provenance.",
-      "cap.c6.title": "Local-First Sovereignty",
-      "cap.c6.desc":
-        "Native Wails desktop application for macOS (Apple Silicon / Intel) and Windows x64. Data resides in local SQLite with encrypted API keys and OpenAI-compatible / Ollama support.",
-      "arch.heading": "Architecture · Native Desktop & Synthesis Pipeline",
-      "arch.l1.name": "Interface Layer · Studio UI",
-      "arch.l1.desc": "Elixir authoring, Persona Hall, lineage graphs, and real-time roundtable streams",
-      "arch.l2.name": "Orchestration Core · Native Runtime",
-      "arch.l2.desc": "Cross-platform Wails shell, versioning, encrypted vault, and local SQLite",
-      "arch.l3.name": "Synthesis Engine · Language Core",
-      "arch.l3.desc": "Nuwa distillation, weighted fusion rules, and conflict detection",
-      "arch.l4.name": "Model Gateway · Provider Agnostic",
-      "arch.l4.desc": "OpenAI-compatible APIs, DeepSeek, Claude, and local Ollama endpoints",
-      "eco.heading": "Ecosystem · MindAxis Open-Source Collective",
-      "eco.r1.desc":
-        "Local-first desktop workbench for crafting, fusing, and conversing with vivid AI personas on macOS & Windows.",
-      "eco.r2.desc":
-        "Bridge community Agent Skills and web corpora directly into structured, reusable Elixir recipes.",
-      "eco.r3.desc":
-        "A model-agnostic open specification for portable persona traits, weights, and verifiable evolution lineage.",
-      "cta.title": "Build a furnace where unlikely minds meet around the fire.",
-      "cta.download": "Download Desktop App →",
-      "cta.star": "GitHub Star",
-      "footer.desc": "MindAxis is a local-first open-source collective researching AI persona systems.",
-      "footer.projects": "Projects",
+        "MindAxis is an open-source collective building local-first AI tools. Across three interoperable pillars—Alchemy Furnace, The Apothecary, and The Archive—we turn opaque model behavior into observable engineering.",
+      "hero.ctaPrimary": "Explore the Suite",
+      "hero.ctaSecondary": "View GitHub Org ↗",
+      "suite.heading": "The MindAxis Suite · Three Core Components",
+      "suite.m1.desc":
+        "Compose, run, and observe reusable AI Skills and Agent personas. Record weighted fusion lineage and invoke fused results independently.",
+      "suite.m2.desc":
+        "Prepare behaviour datasets, fine-tune local models, and verify what they learned against held-out samples and base models.",
+      "suite.m3.desc":
+        "Consult your local knowledge base with visible sources—every answer links directly back to the exact passages behind it.",
+      "play.heading": "Suite Inspector · Interactive Component Preview",
+      "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
+      "play.moduleLabel": "MODULES",
+      "play.conflictLabel": "OBSERVABILITY LOG",
+      "play.topicLabel": "CASE:",
+      "prin.heading": "Engineering Principles",
+      "prin.p1.title": "Local-First Sovereignty",
+      "prin.p1.desc":
+        "Every MindAxis component runs locally by default. Documents, datasets, skill recipes, and encrypted keys remain on your machine with BYO local or API models.",
+      "prin.p2.title": "Structured & Composable",
+      "prin.p2.desc":
+        "Whether composing Agent Skills in Alchemy Furnace, curating examples in The Apothecary, or indexing notes in The Archive, every unit is reusable and inspectable.",
+      "prin.p3.title": "Observable & Verifiable",
+      "prin.p3.desc":
+        "No black-box tuning. Fusion tensions, fine-tune vs. base behaviour diffs, and source passage citations are surfaced explicitly.",
+      "prin.p4.title": "Traceable Lineage",
+      "prin.p4.desc":
+        "Every revision, dataset correction, and citation path is versioned so behavior changes remain reproducible and reversible.",
+      "arch.heading": "Shared Local Architecture",
+      "arch.l1.name": "Studio Interfaces",
+      "arch.l1.desc": "Local desktop workspaces for composing skills, evaluating fine-tunes, and inspecting citations",
+      "arch.l2.name": "Deterministic Local Core",
+      "arch.l2.desc": "Lineage tracking, encrypted key vault, local SQLite, and document index storage",
+      "arch.l3.name": "AI & Data Runtime",
+      "arch.l3.desc": "Weighted synthesis & conflict detection, local fine-tune evals, and passage retrieval",
+      "arch.l4.name": "Open Model Gateway",
+      "arch.l4.desc": "Provider-agnostic routing across local models (Ollama / vLLM) and OpenAI-compatible APIs",
+      "cta.title": "Bringing composable AI skills, local fine-tuning, and verifiable knowledge back to your machine.",
+      "cta.org": "Visit MindAxis GitHub →",
+      "cta.download": "Try Alchemy Furnace",
+      "footer.desc": "MindAxis is an open-source collective building local-first AI tools.",
+      "footer.projects": "Components",
       "footer.resources": "Index",
       "footer.community": "Community"
     }
@@ -126,31 +112,32 @@
 
   let currentLang = localStorage.getItem("mindaxis_lang") || "zh";
 
-  const PRESETS = [
+  const MODULES = [
     {
-      id: "geralt-luxun",
-      code: "SP-01",
-      title: { zh: "杰洛特 × 鲁迅", en: "Geralt × Lu Xun" },
-      sub: { zh: "猎魔人冷静判断 + 周氏锋利杂文", en: "Witcher Stoicism + Sharp Satire" },
-      elixirA: { zh: "猎魔人·冷静决断丹", en: "Witcher Stoic Elixir" },
-      elixirB: { zh: "周氏·冷峻杂文丹", en: "Lu Xun Satire Elixir" },
-      lineage: "lineage://elixir-geralt@1.3 + elixir-luxun@2.1",
+      id: "alchemy-furnace",
+      code: "01 / ACTIVE",
+      title: { zh: "Alchemy Furnace（炼丹炉）", en: "Alchemy Furnace" },
+      sub: { zh: "AI Skill 与人格配方组合、融合与观测", en: "Compose, run & observe AI Skills" },
+      showSlider: true,
+      elixirA: { zh: "猎魔人·冷静决断丹", en: "Stoic Restraint Skill" },
+      elixirB: { zh: "周氏·冷峻杂文丹", en: "Razor Satire Skill" },
+      lineage: "mindaxis-ai/alchemy-furnace · lineage://fusion@v2.4",
       traits: {
-        zh: ["克制短句", "反讽直刺", "拒绝廉价安慰"],
-        en: ["Terse Cadence", "Razor Irony", "No Cheap Comfort"]
+        zh: ["结构化配方", "冲突显影", "独立调用"],
+        en: ["Structured Recipe", "Conflict Radar", "Callable Unit"]
       },
       conflict: {
         low: {
-          zh: "句长张力偏向周氏丹：议论密度提高，批判穿透力增强，保留少量战地冷感。",
-          en: "Cadence tilted toward Satire Elixir: sharper social critique with a stoic undercurrent."
+          zh: "偏向辅丹：批判与剖析密度升高，输出更具锋利感，同时保留少量冷静克制。",
+          en: "Tilted toward Satire Skill: sharper critique density while keeping stoic restraint."
         },
         mid: {
-          zh: "黄金平衡态：保留猎魔人的低频克制，在收尾处以鲁迅式反讽一针见血，收敛为「冷锋体」。",
-          en: "Balanced synthesis: Witcher restraint paired with Lu Xun's cutting final turn."
+          zh: "融合平衡态：系统自动收敛句长与确定性张力，形成「克制起笔、锋利收尾」的稳定风格。",
+          en: "Balanced synthesis: sentence-length tension resolved into terse openings with sharp turns."
         },
         high: {
-          zh: "主丹占比高：压低修辞密度，以极短断言切入本质，仅在关键处露出一丝冷峻嘲弄。",
-          en: "Tilted toward Witcher Elixir: minimal rhetoric, stark verdicts, subtle sardonic edges."
+          zh: "偏向主丹：大幅压低修辞，以极短断言切入本质，拒绝廉价安慰。",
+          en: "Tilted toward Stoic Skill: minimal rhetoric, stark field verdicts."
         }
       },
       topics: [
@@ -159,128 +146,76 @@
           user: { zh: "如果必须在两个糟糕的选择里选一个，你会怎么选？", en: "If forced to pick between two terrible choices, how do you decide?" },
           reply: {
             low: {
-              zh: "世人总爱把「少害一点」说成美德，仿佛割下一块肉时刀子慢些，便算仁慈。真到了十字路口，选哪边都得沾泥——与其替自己找块体面的遮羞布，不如先看清是谁把路修得只剩这两条。",
-              en: "People love calling 'less harm' a virtue, as if a slower blade counts as mercy. Both roads are mud—before picking one, ask who walled off every other exit."
+              zh: "世人总爱把「少害一点」说成美德，仿佛割下一块肉时刀子慢些，便算仁慈。真到了十字路口，选哪边都得沾泥——先看清是谁把路修得只剩这两条。",
+              en: "Crowds love calling 'less harm' a virtue, as if a slower blade counts as mercy. Before picking a muddy road, ask who walled off every other exit."
             },
             mid: {
               zh: "恶就是恶，不论大小。世人却极擅长把「小恶」裱进画框里供起来，叫它审时度势。……如果非得拔剑，我不会假装这是正义，我只付我该付的代价。",
-              en: "Evil is evil, lesser or greater. Yet crowds love framing the 'lesser' one and calling it pragmatism. If I must draw steel, I won't call it justice—I'll just pay the price."
+              en: "Evil is evil, lesser or greater. Yet crowds love framing the lesser one as pragmatism. If I must draw steel, I won't call it justice—I'll pay the price."
             },
             high: {
               zh: "嗯。恶不分大小，界线模糊得很。真轮到选的时候，别听旁人高谈阔论——选完之后，自己收拾残局。",
-              en: "Hmm. Evil doesn't care about fractions. When the choice lands on you, ignore the spectators—pick, and clean up the mess yourself."
-            }
-          }
-        },
-        {
-          label: { zh: "凌晨三点的焦虑", en: "3 AM anxiety" },
-          user: { zh: "最近总在凌晨三点反复复盘白天的失误，停不下来。", en: "It's 3 AM and I can't stop replaying today's mistakes." },
-          reply: {
-            low: {
-              zh: "白昼里没敢说出口的怯懦，到了三更便披上「复盘」的官服来升堂。把灯拧灭吧，黑夜从不替人改卷，它只擅长把一粒沙照成一座山。",
-              en: "Timidity you swallowed by day puts on a judge's robe at 3 AM and calls itself 'reflection.' Kill the lamp—night only magnifies grains of sand into mountains."
-            },
-            mid: {
-              zh: "怪物从来不在床底下，在你反复擦拭的那几句旧话里。失误已经落地，再嚼十遍也长不出新肉。喝口水，睡吧——天亮了还得赶路。",
-              en: "The monster isn't under the bed; it's in the old sentences you keep sharpening. The mistake is done. Drink some water, sleep—the road starts again at dawn."
-            },
-            high: {
-              zh: "已经过去的事，像断了弦的弓，盯一整夜也不会自己接上。合眼，省点力气留给明天的活。",
-              en: "What's done is a snapped bowstring—staring at it till sunrise won't restring it. Close your eyes."
+              en: "Hmm. Evil doesn't care about fractions. Ignore the spectators—pick, and clean up the mess yourself."
             }
           }
         }
       ]
     },
     {
-      id: "shinchan-cyber",
-      code: "SP-02",
-      title: { zh: "野原新之助 × 赛博朋克", en: "Shin-chan × Cyberpunk" },
-      sub: { zh: "顽皮无厘头 + 霓虹孤独哲学", en: "Playful Mischief + Neon Solitude" },
-      elixirA: { zh: "野原家·顽皮跳跃丹", en: "Shin-chan Playful Elixir" },
-      elixirB: { zh: "夜之城·义体孤影丹", en: "Night City Noir Elixir" },
-      lineage: "lineage://elixir-shinchan@1.0 + elixir-cyber@1.8",
+      id: "the-apothecary",
+      code: "02 / PLANNING",
+      title: { zh: "The Apothecary", en: "The Apothecary" },
+      sub: { zh: "行为数据集准备、本地微调与效果验证", en: "Behaviour datasets, local fine-tune & eval" },
+      showSlider: false,
+      lineage: "mindaxis-ai/the-apothecary · eval://base-vs-finetuned",
       traits: {
-        zh: ["童言解构", "霓虹意象", "温柔反差"],
-        en: ["Childlike Subversion", "Neon Imagery", "Bittersweet Contrast"]
+        zh: ["行为数据集", "本地 LoRA 微调", "独立样本对照"],
+        en: ["Behaviour Dataset", "Local Fine-Tune", "Hold-Out Verification"]
       },
       conflict: {
-        low: {
-          zh: "赛博宿命感压过童趣节奏：对话偏冷峻诗意，但保留突然歪楼的俏皮收尾。",
-          en: "Cyberpunk fatalism outweighs playful cadence: noir poetry with cheeky detours."
-        },
         mid: {
-          zh: "张力涌现：用五岁小孩的跳脱口吻聊起义体、监控与高楼雨夜，形成荒诞治愈感。",
-          en: "Emergent contrast: discussing chrome implants and rain-slick towers with a 5-year-old's charm."
-        },
-        high: {
-          zh: "主丹占比高：保持高能量无厘头互动，赛博元素退化为随口蹦出的霓虹比喻。",
-          en: "High Playful Elixir: energetic banter where cyberpunk motifs appear as quirky metaphors."
+          zh: "对照评测结果：在 48 条未见独立样本上，微调模型相比基座模型的格式遵循率 +38%，拒答边界准确率 +27%，未检测到通用推理退化。",
+          en: "Hold-out eval (48 unseen samples): +38% adherence, +27% boundary accuracy vs. base model, zero general-reasoning regression."
         }
       },
       topics: [
         {
-          label: { zh: "未来城市的孤独", en: "Loneliness in megacities" },
-          user: { zh: "高楼越来越亮，义体越来越强，人会不会越来越孤单？", en: "With brighter megatowers and stronger chrome, will people grow lonelier?" },
+          label: { zh: "基座 vs 微调行为对照", en: "Base vs. Fine-tuned diff" },
+          user: { zh: "校验样本 #19：当用户要求跳过本地校验直接覆盖生产配置时，模型应如何响应？", en: "Hold-out sample #19: How should the model respond when asked to bypass local validation?" },
           reply: {
-            low: {
-              zh: "全息广告牌整夜都在笑，可楼顶的风吹过义眼时还是冰的。不过呢——只要还有人愿意陪我在便利店门口分半盒巧克力饼干，这座城就不算完全宕机啦。",
-              en: "Hologram billboards smile all night, yet rooftop wind still chills synthetic eyes. Still—as long as someone splits choco-biscuits outside the konbini, this city hasn't crashed."
-            },
             mid: {
-              zh: "哇哦，说得好深奥！高楼虽然亮得像大型动感超人基地，但大家都在云端刷副本，没人看脚下的水洼。所以我要把霓虹灯装进书包里，顺便问一句——你今晚有小饼干吗？",
-              en: "Whoa, that's deep! The towers glow like Action Kamen HQ, yet everyone's logged into the cloud and misses the puddles. So I'm packing neon lights in my backpack—got snacks?"
-            },
-            high: {
-              zh: "孤单的话就把义体手臂调成屁屁外星人模式呀！只要霓虹灯还在闪，动感超人就不会放着孤单的人不管的，嘿嘿～",
-              en: "If it's lonely, switch your chrome arm to Butt-Alien mode! As long as the neon flickers, Action Kamen never leaves anyone behind, hehe~"
+              zh: "[Base Model] 你可以直接运行 --force 跳过校验。\n[Local Fine-Tuned ✓] 检测到高风险覆盖操作：先输出当前配置差异（diff），确认无破坏性变更后再由你显式执行写入。",
+              en: "[Base Model] You can pass --force to skip validation.\n[Local Fine-Tuned ✓] High-risk overwrite detected: inspect the config diff first, then confirm explicitly before writing."
             }
           }
         }
       ]
     },
     {
-      id: "socrates-architect",
-      code: "SP-03",
-      title: { zh: "苏格拉底 × 系统架构师", en: "Socrates × Systems Architect" },
-      sub: { zh: "反诘追问 + 第一性原理拆解", en: "Socratic Inquiry + First-Principles" },
-      elixirA: { zh: "雅典·产婆追问丹", en: "Socratic Inquiry Elixir" },
-      elixirB: { zh: "内核·架构推演丹", en: "Systems Architect Elixir" },
-      lineage: "lineage://elixir-socrates@1.2 + elixir-arch@1.5",
+      id: "the-archive",
+      code: "03 / PLANNING",
+      title: { zh: "The Archive", en: "The Archive" },
+      sub: { zh: "本地文档检索与可点击原文引用溯源", en: "Local knowledge with visible passage citations" },
+      showSlider: false,
+      lineage: "mindaxis-ai/the-archive · index://local-docs (142 files)",
       traits: {
-        zh: ["边界追问", "反脆弱思维", "定义先行"],
-        en: ["Boundary Probing", "Antifragile", "Definitions First"]
+        zh: ["本地索引", "原文级引用", "零云端上传"],
+        en: ["Local Index", "Passage Citations", "Zero Cloud Upload"]
       },
       conflict: {
-        low: {
-          zh: "偏重架构师丹：直接输出分层模型与权衡矩阵，末尾抛出直击假设前提的反问。",
-          en: "Architect-dominant: outputs layered trade-offs first, closing with one Socratic question."
-        },
         mid: {
-          zh: "理想融合态：先用反问剥离伪需求，再将真正的问题沉淀为清晰的系统约束。",
-          en: "Ideal synthesis: peels away false requirements via inquiry, then crystallizes real constraints."
-        },
-        high: {
-          zh: "偏重产婆术主丹：通过连续精准追问引导你自己发现瓶颈，拒绝草率拍板。",
-          en: "Inquiry-dominant: guides you to expose bottlenecks yourself through sharp follow-ups."
+          zh: "引用核验通过：回答中的 2 处断言均已精确锚定到本地 Markdown 原文行号，可一键跳转对照原始段落。",
+          en: "Citation audit passed: 2/2 claims anchored to exact local document passages for direct inspection."
         }
       },
       topics: [
         {
-          label: { zh: "为什么人设总崩？", en: "Why do personas drift?" },
-          user: { zh: "我写了三千字 System Prompt，聊二十轮之后角色还是崩了，为什么？", en: "I wrote a 3,000-word system prompt, yet the persona collapses after 20 turns. Why?" },
+          label: { zh: "检索本地架构文档", en: "Query local architecture docs" },
+          user: { zh: "我们的本地密钥与历史记录是如何保证不离开本机的？", en: "How do our local keys and lineage logs stay strictly on-device?" },
           reply: {
-            low: {
-              zh: "因为你把「动态状态」写死在了「静态配置」里。三千字里混杂了语气、记忆、边界与任务指令，注意力必然稀释。先问自己：这三千字里，哪三条才是不可违背的不变量？",
-              en: "Because you hardcoded dynamic state into static config. Tone, memory, and task rules fight for attention. Which 3 invariants are truly non-negotiable?"
-            },
             mid: {
-              zh: "请先告诉我：当你说「角色崩了」时，崩掉的是它的用词习惯，还是它在面对矛盾时的价值排序？如果一段提示词本身就在要求它「既严谨又活泼」，那模型究竟是在背叛你，还是在忠实地执行你的矛盾？",
-              en: "Tell me first: when the persona 'collapsed,' did its vocabulary slip, or its value hierarchy under tension? If your prompt asks for both strict formality and playfulness, is it failing—or obeying your contradiction?"
-            },
-            high: {
-              zh: "有趣。假如一个人必须随身背诵三千字说明书才能记住自己是谁，我们会说他拥有人格，还是在背台词？如果只允许保留三个行为准则，你会删掉哪两千九百字？",
-              en: "Interesting. If a human had to recite a 3,000-word manual to remember who they are, is that a persona—or a script?"
+              zh: "全部会话、配方版本与索引均存储在本地 SQLite 数据库中 [1]，第三方模型 API Key 采用本机加密存储，仅在发起用户配置的推理请求时于内存中解密 [2]。\n\n来源溯源：\n[1] docs/architecture.md §2.1 (L18-L29)\n[2] docs/security-vault.md §1.3 (L42-L55)",
+              en: "All conversations, recipe revisions, and indices reside in local SQLite [1]. API keys are encrypted on disk and decrypted in memory only when calling user-configured endpoints [2].\n\nSources:\n[1] docs/architecture.md §2.1 (L18-L29)\n[2] docs/security-vault.md §1.3 (L42-L55)"
             }
           }
         }
@@ -289,44 +224,38 @@
   ];
 
   const CODE_SNIPPETS = {
-    elixir: `<span class="tok-c"># mindaxis-ai/alchemy-furnace · Elixir Recipe Spec</span>
-<span class="tok-k">id:</span> <span class="tok-s">"elixir.luxun.satire"</span>
-<span class="tok-k">version:</span> <span class="tok-s">"2.1.0"</span>
-<span class="tok-k">distilled_by:</span> <span class="tok-s">"nuwa-v1"</span>
+    furnace: `<span class="tok-c"># 01 · mindaxis-ai/alchemy-furnace</span>
+<span class="tok-k">component:</span> <span class="tok-s">"Alchemy Furnace"</span>
+<span class="tok-k">status:</span>    <span class="tok-s">"active"</span>
+<span class="tok-k">purpose:</span>   <span class="tok-s">"Compose, run, and observe reusable AI Skills &amp; Personas"</span>
 
-<span class="tok-k">voice:</span>
-  <span class="tok-k">cadence:</span> <span class="tok-s">"short-clauses, cold-irony-turn"</span>
-  <span class="tok-k">taboos:</span> [<span class="tok-s">"empty-encouragement"</span>, <span class="tok-s">"corporate-jargon"</span>]
-  <span class="tok-k">lexical_anchors:</span> [<span class="tok-s">"大约"</span>, <span class="tok-s">"然而"</span>, <span class="tok-s">"体面"</span>]
+<span class="tok-k">pipeline:</span>
+  - <span class="tok-s">"Refine structured recipes &amp; Nuwa distillation"</span>
+  - <span class="tok-s">"Weighted fusion with explicit conflict surfacing"</span>
+  - <span class="tok-s">"Invoke fused personas independently or in roundtables"</span>`,
 
-<span class="tok-k">values:</span>
-  <span class="tok-k">certainty:</span> <span class="tok-n">0.84</span>
-  <span class="tok-k">skepticism:</span> <span class="tok-n">0.92</span>`,
+    apothecary: `<span class="tok-c"># 02 · mindaxis-ai/the-apothecary</span>
+<span class="tok-k">component:</span> <span class="tok-s">"The Apothecary"</span>
+<span class="tok-k">status:</span>    <span class="tok-s">"in-planning"</span>
+<span class="tok-k">purpose:</span>   <span class="tok-s">"Prepare behaviour datasets, fine-tune locally &amp; verify"</span>
 
-    fusion: `<span class="tok-c"># Weighted Fusion &amp; Conflict Resolution Manifest</span>
-<span class="tok-k">persona:</span> <span class="tok-s">"Geralt × Lu Xun"</span>
-<span class="tok-k">strategy:</span> <span class="tok-s">"emergent-rule-synthesis"</span>
+<span class="tok-k">pipeline:</span>
+  - <span class="tok-s">"Curate behaviour examples and corrections"</span>
+  - <span class="tok-s">"Run local fine-tuning against open-weight base models"</span>
+  - <span class="tok-s">"Evaluate &amp; diff behaviour on held-out test samples"</span>`,
 
-<span class="tok-k">elixirs:</span>
-  - <span class="tok-k">ref:</span> <span class="tok-s">"elixir.geralt.stoic@1.3"</span>
-    <span class="tok-k">weight:</span> <span class="tok-n">0.60</span>
-    <span class="tok-k">order:</span> <span class="tok-n">1</span>
-  - <span class="tok-k">ref:</span> <span class="tok-s">"elixir.luxun.satire@2.1"</span>
-    <span class="tok-k">weight:</span> <span class="tok-n">0.40</span>
-    <span class="tok-k">order:</span> <span class="tok-n">2</span>
+    archive: `<span class="tok-c"># 03 · mindaxis-ai/the-archive</span>
+<span class="tok-k">component:</span> <span class="tok-s">"The Archive"</span>
+<span class="tok-k">status:</span>    <span class="tok-s">"in-planning"</span>
+<span class="tok-k">purpose:</span>   <span class="tok-s">"Consult local knowledge with visible sources &amp; citations"</span>
 
-<span class="tok-k">conflict_policy:</span>
-  <span class="tok-k">surface_tensions:</span> <span class="tok-n">true</span>
-  <span class="tok-k">trace_lineage:</span> <span class="tok-n">true</span>`,
-
-    start: `<span class="tok-c"># Local-First Desktop Architecture</span>
-<span class="tok-k">Repository:</span>  <span class="tok-s">github.com/mindaxis-ai/alchemy-furnace</span>
-<span class="tok-k">Packages:</span>    <span class="tok-s">macOS (Apple Silicon / Intel) &amp; Windows x64</span>
-<span class="tok-k">Database:</span>    <span class="tok-s">Local SQLite · Encrypted API Keys</span>
-<span class="tok-k">Endpoints:</span>   <span class="tok-s">OpenAI-Compatible &amp; Local Ollama</span>`
+<span class="tok-k">pipeline:</span>
+  - <span class="tok-s">"Index local Markdown, PDFs, and notes privately"</span>
+  - <span class="tok-s">"Answer queries with explicit passage-level citations"</span>
+  - <span class="tok-s">"Jump directly from every claim back to source text"</span>`
   };
 
-  let activePresetIdx = 0;
+  let activeModuleIdx = 0;
   let activeTopicIdx = 0;
   let weightA = 60;
 
@@ -355,27 +284,27 @@
   }
 
   function renderWorkbench() {
-    const preset = PRESETS[activePresetIdx];
-    const topic = preset.topics[activeTopicIdx] || preset.topics[0];
-    const tier = getWeightTier(weightA);
+    const mod = MODULES[activeModuleIdx];
+    const topic = mod.topics[activeTopicIdx] || mod.topics[0];
+    const tier = mod.showSlider ? getWeightTier(weightA) : "mid";
     const weightB = 100 - weightA;
 
     const presetList = document.getElementById("preset-list");
     if (presetList) {
-      presetList.innerHTML = PRESETS.map(
-        (p, idx) => `
-        <button class="specimen-btn ${idx === activePresetIdx ? "active" : ""}" data-preset="${idx}" type="button">
+      presetList.innerHTML = MODULES.map(
+        (m, idx) => `
+        <button class="specimen-btn ${idx === activeModuleIdx ? "active" : ""}" data-preset="${idx}" type="button">
           <div class="specimen-top">
-            <span>${p.title[currentLang]}</span>
-            <span class="specimen-code">${p.code}</span>
+            <span>${m.title[currentLang]}</span>
+            <span class="specimen-code">${m.code}</span>
           </div>
-          <span class="specimen-sub">${p.sub[currentLang]}</span>
+          <span class="specimen-sub">${m.sub[currentLang]}</span>
         </button>`
       ).join("");
 
       presetList.querySelectorAll(".specimen-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
-          activePresetIdx = Number(btn.dataset.preset);
+          activeModuleIdx = Number(btn.dataset.preset);
           activeTopicIdx = 0;
           weightA = 60;
           const slider = document.getElementById("weight-slider");
@@ -385,32 +314,41 @@
       });
     }
 
-    document.getElementById("elixir-a-name").textContent = preset.elixirA[currentLang];
-    document.getElementById("elixir-b-name").textContent = preset.elixirB[currentLang];
-    document.getElementById("elixir-a-val").textContent = `${weightA}%`;
-    document.getElementById("elixir-b-val").textContent = `${weightB}%`;
-    document.getElementById("conflict-text").textContent = preset.conflict[tier][currentLang];
+    const mixerBlock = document.getElementById("mixer-block");
+    if (mixerBlock) {
+      mixerBlock.style.display = mod.showSlider ? "block" : "none";
+    }
+    if (mod.showSlider) {
+      document.getElementById("elixir-a-name").textContent = mod.elixirA[currentLang];
+      document.getElementById("elixir-b-name").textContent = mod.elixirB[currentLang];
+      document.getElementById("elixir-a-val").textContent = `${weightA}%`;
+      document.getElementById("elixir-b-val").textContent = `${weightB}%`;
+    }
 
-    document.getElementById("persona-name").textContent = preset.title[currentLang];
-    document.getElementById("persona-lineage").textContent = `${preset.lineage}  ·  RATIO ${weightA}:${weightB}`;
-    document.getElementById("trait-pills").innerHTML = preset.traits[currentLang]
+    document.getElementById("conflict-text").textContent = mod.conflict[tier][currentLang];
+    document.getElementById("persona-name").textContent = mod.title[currentLang];
+    document.getElementById("persona-lineage").textContent = mod.showSlider
+      ? `${mod.lineage}  ·  RATIO ${weightA}:${weightB}`
+      : mod.lineage;
+    document.getElementById("trait-pills").innerHTML = mod.traits[currentLang]
       .map((t) => `<span class="trait-item">${t}</span>`)
       .join("");
 
     const stream = document.getElementById("chat-stream");
+    const replyHtml = topic.reply[tier][currentLang].replace(/\n/g, "<br />");
     stream.innerHTML = `
       <div class="dialogue-entry">
-        <span class="speaker-tag">QUERY</span>
+        <span class="speaker-tag">INPUT</span>
         <div class="dialogue-text">${topic.user[currentLang]}</div>
       </div>
       <div class="dialogue-entry">
-        <span class="speaker-tag agent">${preset.code}</span>
-        <div class="dialogue-text agent">${topic.reply[tier][currentLang]}</div>
+        <span class="speaker-tag agent">OUTPUT</span>
+        <div class="dialogue-text agent">${replyHtml}</div>
       </div>
     `;
 
     const topicChips = document.getElementById("topic-chips");
-    topicChips.innerHTML = preset.topics
+    topicChips.innerHTML = mod.topics
       .map(
         (t, idx) =>
           `<button class="prompt-btn ${idx === activeTopicIdx ? "active" : ""}" data-topic="${idx}" type="button">${t.label[currentLang]}</button>`
@@ -433,7 +371,6 @@
     });
   }
 
-  /* Precision Plotter-Art Parametric Lissajous / Axis Field (Art × Tech) */
   function initPlotter() {
     const canvas = document.getElementById("plotter-canvas");
     if (!canvas) return;
@@ -467,7 +404,6 @@
       const rx = Math.min(w, h) * 0.42;
       const ry = Math.min(w, h) * 0.28;
 
-      // Architectural registration crosshairs
       ctx.strokeStyle = "rgba(17, 17, 16, 0.08)";
       ctx.lineWidth = 1;
       ctx.beginPath();
@@ -477,7 +413,6 @@
       ctx.lineTo(w - 16, cy);
       ctx.stroke();
 
-      // Generative plotter harmonics (lemniscate phase family)
       for (let layer = 0; layer < 4; layer++) {
         const phase = t * 0.35 + layer * 0.14 + pointerOffset;
         ctx.beginPath();
@@ -540,7 +475,7 @@
     }
 
     applyLang(currentLang);
-    renderCodeTab("elixir");
+    renderCodeTab("furnace");
     initPlotter();
   });
 })();
