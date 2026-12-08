@@ -53,7 +53,7 @@
       "footer.desc": "MindAxis（灵枢）是一个构建本地优先 AI 工具矩阵的开源组织。",
       "footer.projects": "Components",
       "footer.resources": "Index",
-      "footer.contact": "联系 · Contact"
+      "footer.contact": "Contact"
     },
     en: {
       "nav.suite": "01 / Suite",
