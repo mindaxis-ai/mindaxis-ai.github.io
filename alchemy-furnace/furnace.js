@@ -8,7 +8,7 @@
       "nav.cap": "02 / 核心能力",
       "nav.arch": "03 / 工程架构",
       "hero.kicker": "MINDAXIS COMPONENT 01 · ACTIVE · LOCAL-FIRST DESKTOP",
-      "hero.title": "炼丹炉 <em>Alchemy Furnace</em>",
+      "hero.title": "<em>Alchemy Furnace</em>",
       "hero.lead": "组合、运行并观测可复用的 AI Skill 与 Agent 人格。把语言节奏、价值偏好与思维习惯沉淀为可编辑的「金丹」，记录权重融合与冲突过程，并让融合结果可独立调用。",
       "hero.download": "下载桌面安装包 (macOS / Win) →",
       "hero.source": "查看源码 ↗",

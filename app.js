@@ -116,7 +116,7 @@
     {
       id: "alchemy-furnace",
       code: "01 / ACTIVE",
-      title: { zh: "Alchemy Furnace（炼丹炉）", en: "Alchemy Furnace" },
+      title: { zh: "Alchemy Furnace · 炼丹炉", en: "Alchemy Furnace" },
       sub: { zh: "AI Skill 与人格配方组合、融合与观测", en: "Compose, run & observe AI Skills" },
       showSlider: true,
       elixirA: { zh: "猎魔人·冷静决断丹", en: "Stoic Restraint Skill" },
@@ -164,7 +164,7 @@
     {
       id: "the-apothecary",
       code: "02 / PLANNING",
-      title: { zh: "The Apothecary", en: "The Apothecary" },
+      title: { zh: "The Apothecary · 百草堂", en: "The Apothecary" },
       sub: { zh: "行为数据集准备、本地微调与效果验证", en: "Behaviour datasets, local fine-tune & eval" },
       showSlider: false,
       lineage: "mindaxis-ai/the-apothecary · eval://base-vs-finetuned",
@@ -194,7 +194,7 @@
     {
       id: "the-archive",
       code: "03 / PLANNING",
-      title: { zh: "The Archive", en: "The Archive" },
+      title: { zh: "The Archive · 藏经阁", en: "The Archive" },
       sub: { zh: "本地文档检索与可点击原文引用溯源", en: "Local knowledge with visible passage citations" },
       showSlider: false,
       lineage: "mindaxis-ai/the-archive · index://local-docs (142 files)",
