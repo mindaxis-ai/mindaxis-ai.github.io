@@ -3,125 +3,102 @@
 
   const I18N = {
     zh: {
-      "nav.playground": "炼丹演示",
-      "nav.capabilities": "核心能力",
-      "nav.architecture": "工程架构",
-      "nav.ecosystem": "开源生态",
-      "hero.badge": "Alchemy Furnace 炼丹炉 · 本地优先 AI 人格工作台现已开源 →",
-      "hero.title": '让 AI 不止于回答，<br />而是拥有<span class="gold-gradient">可演化的灵魂</span>',
-      "hero.subtitle":
+      "nav.playground": "01 / 炼丹实验台",
+      "nav.capabilities": "02 / 核心能力",
+      "nav.architecture": "03 / 工程架构",
+      "nav.ecosystem": "04 / 开源版图",
+      "hero.kicker": "OPEN SOURCE PERSONA RESEARCH · LOCAL-FIRST",
+      "hero.title": "让 AI 不止于回答，<br />而成为<em>可演化</em>的灵魂。",
+      "hero.lead":
         "MindAxis（灵枢）是一个探索下一代 AI 人格系统与多智能体涌现的开源组织。我们将语言节奏、价值取向与思维习惯抽象为可组合、可追溯的「金丹」，在本地构建真正鲜活的数字个体。",
       "hero.ctaPrimary": "探索炼丹炉 Alchemy Furnace",
-      "hero.ctaSecondary": "浏览 GitHub 组织",
-      "play.eyebrow": "Interactive Persona Synthesis",
-      "play.title": "把「人格」拆成可组合的金丹，观察碰撞与涌现",
-      "play.desc":
-        "不再把角色锁死在一段静态 Prompt 里。拖动下方金丹权重，直观感受不同语言配方在炼丹炉中的融合、张力冲突与围炉论道表现。",
-      "play.status": "Local Engine Ready",
-      "play.presetsLabel": "经典融合丹方 · Presets",
-      "play.mixerLabel": "服丹权重调谐 · Weight Tuning",
-      "play.conflictLabel": "⚡ Conflict Radar · 表达张力检测",
-      "play.topicLabel": "论道议题:",
-      "cap.eyebrow": "Core Capabilities",
-      "cap.title": "面向长期演化的人格工程工作台",
-      "cap.desc":
-        "从文本蒸馏、结构化配方、权重融合到多角色圆桌，炼丹炉把原本不可控的玄学提示词，转化为可沉淀、可回溯的工程资产。",
-      "cap.c1.title": "金丹炼制与「女娲蒸馏」",
+      "hero.ctaSecondary": "进入交互实验台",
+      "play.heading": "炼丹实验台 · 人格融合与冲突显影",
+      "play.note": "DRAG RATIO TO OBSERVE EMERGENT CADENCE",
+      "play.presetsLabel": "SPECIMENS / 融合样本",
+      "play.mixerLabel": "RATIO INSTRUMENT / 权重配比",
+      "play.conflictLabel": "TENSION LOG / 冲突观测",
+      "play.topicLabel": "PROMPT:",
+      "cap.heading": "核心能力 · 面向长期演化的人格工程",
+      "cap.c1.title": "金丹炼制与女娲蒸馏",
       "cap.c1.desc":
-        "金丹不是一句空泛的风格标签，而是结构化的语言配方：精确刻画常用词、句式节奏、判断习惯、反感表达、知识偏好与示例对话。支持手工精雕，也可通过女娲蒸馏从已有文本一键提炼可审阅草稿。",
+        "金丹不是一句空泛的风格形容词，而是可编辑的结构化语言配方：记录常用词、句式节奏、判断习惯、反感表达、知识偏好与边界。既可手工精雕，也能通过女娲蒸馏从已有文本提炼可审阅草稿。",
       "cap.c2.title": "道人府：活体角色塑造",
       "cap.c2.desc":
-        "为每位道人独立配置身份、基础性格、头像、模型路由与长期记忆。服丹时自由编排权重与先后顺序，系统自动合成为稳定的运行时人格规则。",
+        "为每位道人独立配置身份、基础性格、头像、模型与记忆设置。服丹时自由指定权重与先后顺序，系统将基础人格与绑定金丹合成为持续演化的运行时规则。",
       "cap.c3.title": "人格融合与冲突显影",
       "cap.c3.desc":
-        "多枚金丹并非机械拼接，而是依据权重与顺序生成全新行为规则，并主动标注句式长短、确定性、幽默方式与价值观矛盾，让角色混搭变得可观察、可迭代。",
-      "cap.c4.title": "一对一深谈与「围炉论道」",
+        "多枚金丹并非机械拼接提示词，而是按权重和顺序生成全新行为规则，并主动标注句式长短、确定性、幽默方式与价值判断矛盾，让角色混搭成为可观察的实验过程。",
+      "cap.c4.title": "对谈与围炉论道",
       "cap.c4.desc":
-        "既可以与单一角色长期共处、持续对话，也能邀请杰洛特、鲁迅、小新或你的原创角色围坐同一间房围绕共同议题交锋。误解、反驳、接话与意外共鸣都会成为下一次创作的养分。",
+        "支持一对一长期陪伴对话，也支持邀请多个道人围坐同一间房围绕共同议题交锋。不同经验与说话方式带来的误解、反驳、接话与共鸣，都会沉淀为下一次创作的材料。",
       "cap.c5.title": "可追溯的演化血统",
       "cap.c5.desc":
-        "每一枚金丹的丹方版本、服用历史与融合来源均完整记录，如同人格世界的 Git 历史。金丹可作为消耗品吸收，同时永久留存演化脉络与回滚能力。",
+        "金丹、丹方版本、服用记录与融合来源均可完整回溯，如同人格世界的版本控制。金丹可作为消耗品吸收，同时永久留存已吸收能力与历史脉络。",
       "cap.c6.title": "本地优先与数据主权",
       "cap.c6.desc":
-        "基于 Wails 原生桌面运行于 macOS（Apple Silicon / Intel）与 Windows x64。全部对话与丹方默认存储在本地 SQLite，API Key 加密保存，自由接入任意 OpenAI 兼容或本地模型。",
-      "arch.eyebrow": "Architecture & Spec",
-      "arch.title": "轻量原生桌面架构，清晰解耦的人格合成管线",
-      "arch.desc":
-        "Go 负责桌面运行时与状态编排，Python 专注语言模式蒸馏与合成引擎，Next.js 提供顺滑交互体验，兼顾工程性能与 AI 生态扩展性。",
+        "基于 Wails 原生桌面运行于 macOS（Apple Silicon / Intel）与 Windows x64。数据默认存于本地 SQLite，API Key 加密保存，自由接入任意 OpenAI 兼容接口或本地模型。",
+      "arch.heading": "工程架构 · 轻量原生桌面与解耦合成管线",
       "arch.l1.name": "交互界面层 · Studio UI",
-      "arch.l1.desc": "丹房编辑、道人府管理、融合图谱与围炉论道实时对话流",
+      "arch.l1.desc": "丹房编辑、道人府管理、融合血统图谱与围炉论道对话流",
       "arch.l2.name": "桌面与业务编排层 · Native Core",
       "arch.l2.desc": "跨平台原生外壳、版本追踪、加密密钥库与本地 SQLite 持久化",
       "arch.l3.name": "人格合成引擎 · Synthesis Engine",
-      "arch.l3.desc": "女娲文本蒸馏、加权丹方融合、风格冲突检测与规则涌现",
+      "arch.l3.desc": "女娲文本蒸馏、加权丹方融合、冲突检测与行为规则涌现",
       "arch.l4.name": "模型网关层 · Model Gateway",
-      "arch.l4.desc": "无缝适配 OpenAI / DeepSeek / Claude 兼容接口与本地 Ollama",
-      "eco.eyebrow": "MindAxis Ecosystem",
-      "eco.title": "围绕人格演化的开源版图",
-      "eco.desc":
-        "MindAxis（灵枢）不止于单一工具，我们正逐步构建从桌面工作台、技能互操作到开放人格规范的完整开源生态。",
+      "arch.l4.desc": "统一接入 OpenAI 兼容接口、DeepSeek、Claude 及本地 Ollama",
+      "eco.heading": "开源版图 · MindAxis 组织生态",
       "eco.r1.desc":
-        "本地优先 AI 人格塑造桌面工作台。以金丹炼制、道人塑造、加权融合与围炉论道为核心，支持 macOS 与 Windows。",
+        "本地优先 AI 人格塑造桌面工作台。以金丹炼制、道人塑造、加权融合与围炉论道为核心，提供 macOS 与 Windows 安装包。",
       "eco.r2.desc":
         "打通社区 Agent Skill 与金丹配方格式，支持将外部提示词工程与互联网人物语料一键导入并蒸馏为可复用金丹。",
       "eco.r3.desc":
-        "探索跨模型、跨框架的可移植人格描述与演化血统协议，让精心养成的数字个体不再被绑定在单一平台。",
-      "cta.title": "造一尊丹炉，让未曾谋面的灵魂在此围炉夜话",
-      "cta.desc":
-        "欢迎每一位对 AI 人格、Agent 交互与提示词工程着迷的开发者与创作者加入 MindAxis，试用、提 Issue 或点亮一颗 Star。",
-      "cta.download": "下载桌面安装包 (macOS / Win)",
-      "cta.star": "在 GitHub 上点亮 Star",
-      "footer.desc": "本地优先的开源 AI 人格研究与工程组织。探索可组合、可追溯、可涌现的数字灵魂。",
-      "footer.projects": "开源项目",
-      "footer.resources": "资源导航",
-      "footer.community": "参与贡献"
+        "探索跨模型、跨框架的可移植人格描述与演化血统规范，让精心养成的数字个体不再被绑定在单一平台。",
+      "cta.title": "造一尊丹炉，让原本不会相遇的灵魂在此围炉夜话。",
+      "cta.download": "下载桌面安装包 →",
+      "cta.star": "GitHub Star",
+      "footer.desc": "MindAxis（灵枢）是一个本地优先的开源 AI 人格研究与工程组织。",
+      "footer.projects": "Projects",
+      "footer.resources": "Index",
+      "footer.community": "Community"
     },
     en: {
-      "nav.playground": "Playground",
-      "nav.capabilities": "Capabilities",
-      "nav.architecture": "Architecture",
-      "nav.ecosystem": "Ecosystem",
-      "hero.badge": "Alchemy Furnace · Local-First AI Persona Workbench is Open Source →",
-      "hero.title": 'Beyond Static Prompts.<br /><span class="gold-gradient">Living AI Personas.</span>',
-      "hero.subtitle":
-        "MindAxis is an open-source collective exploring composable AI persona systems and multi-agent emergence. Abstract speech cadence, values, and reasoning into traceable Elixirs—crafted and evolved locally.",
+      "nav.playground": "01 / Lab",
+      "nav.capabilities": "02 / Primitives",
+      "nav.architecture": "03 / Architecture",
+      "nav.ecosystem": "04 / Ecosystem",
+      "hero.kicker": "OPEN SOURCE PERSONA RESEARCH · LOCAL-FIRST",
+      "hero.title": "Beyond static prompts.<br /><em>Living</em> digital minds.",
+      "hero.lead":
+        "MindAxis is an open-source collective researching composable AI persona systems and multi-agent emergence. We abstract speech cadence, values, and reasoning into traceable Elixirs—crafted and evolved locally.",
       "hero.ctaPrimary": "Explore Alchemy Furnace",
-      "hero.ctaSecondary": "View GitHub Org",
-      "play.eyebrow": "Interactive Persona Synthesis",
-      "play.title": "Compose Personalities Like Elixirs. Watch What Emerges.",
-      "play.desc":
-        "Stop locking characters inside brittle walls of text. Tune Elixir weights below to inspect real-time conflict resolution and emergent voice in the Fireside Roundtable.",
-      "play.status": "Local Engine Ready",
-      "play.presetsLabel": "Fusion Presets",
-      "play.mixerLabel": "Elixir Weight Tuning",
-      "play.conflictLabel": "⚡ Conflict Radar · Tension Analysis",
-      "play.topicLabel": "Prompt:",
-      "cap.eyebrow": "Core Capabilities",
-      "cap.title": "A Local-First Workbench for Evolving Digital Minds",
-      "cap.desc":
-        "From Nuwa text distillation and structured language recipes to weighted fusion and multi-agent salons, Alchemy Furnace turns prompt craft into versioned engineering.",
+      "hero.ctaSecondary": "Open Persona Lab",
+      "play.heading": "Persona Lab · Weighted Fusion & Tension Analysis",
+      "play.note": "DRAG RATIO TO OBSERVE EMERGENT CADENCE",
+      "play.presetsLabel": "SPECIMENS",
+      "play.mixerLabel": "RATIO INSTRUMENT",
+      "play.conflictLabel": "TENSION LOG",
+      "play.topicLabel": "PROMPT:",
+      "cap.heading": "System Primitives · Engineering Living Personas",
       "cap.c1.title": "Elixir Refining & Nuwa Distillation",
       "cap.c1.desc":
-        "An Elixir isn't a vague adjective—it's an editable language recipe encoding vocabulary, cadence, taboos, reasoning habits, and examples. Craft manually or distill drafts from raw texts via Nuwa.",
+        "An Elixir is an editable language recipe capturing lexical anchors, rhythm, judgment habits, taboos, and examples. Author manually or distill structured drafts from raw text via Nuwa.",
       "cap.c2.title": "Persona Hall (道人府)",
       "cap.c2.desc":
-        "Configure each Agent with identity, base temperament, avatar, model routing, and persistent memory. Bind multiple Elixirs by weight and sequence to synthesize living runtime behavior.",
+        "Configure each Agent with identity, base temperament, model routing, and persistent memory. Bind multiple Elixirs by weight and sequence to synthesize living runtime behavior.",
       "cap.c3.title": "Weighted Fusion & Conflict Surfacing",
       "cap.c3.desc":
-        "Rather than naively concatenating prompts, fusion synthesizes new behavioral rules while explicitly surfacing tensions in sentence length, certainty, humor, and values.",
+        "Rather than concatenating prompts, fusion generates new behavioral rules while surfacing tensions in sentence length, certainty, humor, and values.",
       "cap.c4.title": "1-on-1 Dialogue & Fireside Roundtable",
       "cap.c4.desc":
-        "Converse deeply with a single persona or invite clashing minds—Geralt, Lu Xun, Shin-chan, or your own creations—into one room where friction, banter, and resonance emerge naturally.",
+        "Converse deeply with a single persona or gather contrasting minds in one salon where friction, banter, and unexpected resonance become raw material for creation.",
       "cap.c5.title": "Traceable Evolution Lineage",
       "cap.c5.desc":
-        "Every recipe revision, ingestion log, and fusion ancestry is tracked like Git history. Consume Elixirs while retaining full provenance and effortless rollback.",
+        "Every recipe revision, ingestion log, and fusion ancestry is tracked like Git history—preserving absorbed capabilities and full provenance.",
       "cap.c6.title": "Local-First Sovereignty",
       "cap.c6.desc":
-        "Native Wails desktop app for macOS (Apple Silicon & Intel) and Windows x64. Data lives in local SQLite with encrypted API keys and full OpenAI-compatible & Ollama support.",
-      "arch.eyebrow": "Architecture & Spec",
-      "arch.title": "Native Desktop Runtime, Decoupled Synthesis Pipeline",
-      "arch.desc":
-        "Go orchestrates desktop performance and encrypted storage, Python powers language distillation and fusion, and Next.js delivers a fluid studio experience.",
+        "Native Wails desktop application for macOS (Apple Silicon / Intel) and Windows x64. Data resides in local SQLite with encrypted API keys and OpenAI-compatible / Ollama support.",
+      "arch.heading": "Architecture · Native Desktop & Synthesis Pipeline",
       "arch.l1.name": "Interface Layer · Studio UI",
       "arch.l1.desc": "Elixir authoring, Persona Hall, lineage graphs, and real-time roundtable streams",
       "arch.l2.name": "Orchestration Core · Native Runtime",
@@ -129,25 +106,20 @@
       "arch.l3.name": "Synthesis Engine · Language Core",
       "arch.l3.desc": "Nuwa distillation, weighted fusion rules, and conflict detection",
       "arch.l4.name": "Model Gateway · Provider Agnostic",
-      "arch.l4.desc": "OpenAI / DeepSeek / Claude compatible APIs and local Ollama endpoints",
-      "eco.eyebrow": "MindAxis Ecosystem",
-      "eco.title": "Open-Source Roadmap for Persona Engineering",
-      "eco.desc":
-        "MindAxis is building an open ecosystem spanning desktop tooling, Skill/MCP interoperability, and portable persona evolution standards.",
+      "arch.l4.desc": "OpenAI-compatible APIs, DeepSeek, Claude, and local Ollama endpoints",
+      "eco.heading": "Ecosystem · MindAxis Open-Source Collective",
       "eco.r1.desc":
-        "Our flagship local-first desktop workbench for crafting, fusing, and conversing with vivid AI personas on macOS & Windows.",
+        "Local-first desktop workbench for crafting, fusing, and conversing with vivid AI personas on macOS & Windows.",
       "eco.r2.desc":
         "Bridge community Agent Skills and web corpora directly into structured, reusable Elixir recipes.",
       "eco.r3.desc":
-        "An open, model-agnostic specification for portable persona traits, weights, and verifiable evolution lineage.",
-      "cta.title": "Build a Furnace Where Unlikely Minds Meet Around the Fire",
-      "cta.desc":
-        "Join builders, writers, and agent researchers exploring living AI personas. Download the desktop app, open an issue, or star us on GitHub.",
-      "cta.download": "Download Desktop App (macOS / Win)",
-      "cta.star": "Star on GitHub",
-      "footer.desc": "An open-source collective exploring local-first AI personas, weighted fusion, and multi-agent emergence.",
+        "A model-agnostic open specification for portable persona traits, weights, and verifiable evolution lineage.",
+      "cta.title": "Build a furnace where unlikely minds meet around the fire.",
+      "cta.download": "Download Desktop App →",
+      "cta.star": "GitHub Star",
+      "footer.desc": "MindAxis is a local-first open-source collective researching AI persona systems.",
       "footer.projects": "Projects",
-      "footer.resources": "Navigation",
+      "footer.resources": "Index",
       "footer.community": "Community"
     }
   };
@@ -157,9 +129,8 @@
   const PRESETS = [
     {
       id: "geralt-luxun",
-      avatar: "剑",
+      code: "SP-01",
       title: { zh: "杰洛特 × 鲁迅", en: "Geralt × Lu Xun" },
-      tag: "v2.4 · Fused",
       sub: { zh: "猎魔人冷静判断 + 周氏锋利杂文", en: "Witcher Stoicism + Sharp Satire" },
       elixirA: { zh: "猎魔人·冷静决断丹", en: "Witcher Stoic Elixir" },
       elixirB: { zh: "周氏·冷峻杂文丹", en: "Lu Xun Satire Elixir" },
@@ -170,21 +141,21 @@
       },
       conflict: {
         low: {
-          zh: "检测到「沉默寡言」与「杂文尖锐剖析」存在句长张力：当前偏重周氏丹，输出将更具批判穿透力，保留少量战地冷感。",
-          en: "Sentence-length tension detected: tilted toward Satire Elixir—sharper social critique with a stoic undercurrent."
+          zh: "句长张力偏向周氏丹：议论密度提高，批判穿透力增强，保留少量战地冷感。",
+          en: "Cadence tilted toward Satire Elixir: sharper social critique with a stoic undercurrent."
         },
         mid: {
-          zh: "黄金平衡态：保留猎魔人的低频克制，在收尾处以鲁迅式反讽一针见血，冲突自动收敛为「冷锋体」。",
-          en: "Balanced synthesis: Witcher restraint paired with Lu Xun's cutting final turn—converged into a cold-blade cadence."
+          zh: "黄金平衡态：保留猎魔人的低频克制，在收尾处以鲁迅式反讽一针见血，收敛为「冷锋体」。",
+          en: "Balanced synthesis: Witcher restraint paired with Lu Xun's cutting final turn."
         },
         high: {
-          zh: "当前偏重猎魔人主丹：大幅压低议论密度，以极短断言切入本质，仅在关键处露出一丝冷峻嘲弄。",
-          en: "Tilted toward Witcher Elixir: minimal rhetoric, stark field verdicts, with only subtle sardonic edges."
+          zh: "主丹占比高：压低修辞密度，以极短断言切入本质，仅在关键处露出一丝冷峻嘲弄。",
+          en: "Tilted toward Witcher Elixir: minimal rhetoric, stark verdicts, subtle sardonic edges."
         }
       },
       topics: [
         {
-          label: { zh: "如何看待「两害相权取其轻」？", en: "Thoughts on 'the lesser evil'?" },
+          label: { zh: "两害相权取其轻", en: "The lesser evil" },
           user: { zh: "如果必须在两个糟糕的选择里选一个，你会怎么选？", en: "If forced to pick between two terrible choices, how do you decide?" },
           reply: {
             low: {
@@ -202,12 +173,12 @@
           }
         },
         {
-          label: { zh: "深夜焦虑睡不着怎么办？", en: "Can't sleep from late-night anxiety." },
+          label: { zh: "凌晨三点的焦虑", en: "3 AM anxiety" },
           user: { zh: "最近总在凌晨三点反复复盘白天的失误，停不下来。", en: "It's 3 AM and I can't stop replaying today's mistakes." },
           reply: {
             low: {
               zh: "白昼里没敢说出口的怯懦，到了三更便披上「复盘」的官服来升堂。把灯拧灭吧，黑夜从不替人改卷，它只擅长把一粒沙照成一座山。",
-              en: "Timidity you swallowed by day puts on a judge's robe at 3 AM and calls itself 'reflection.' Kill the lamp—the night never grades fairly; it only magnifies grains of sand into mountains."
+              en: "Timidity you swallowed by day puts on a judge's robe at 3 AM and calls itself 'reflection.' Kill the lamp—night only magnifies grains of sand into mountains."
             },
             mid: {
               zh: "怪物从来不在床底下，在你反复擦拭的那几句旧话里。失误已经落地，再嚼十遍也长不出新肉。喝口水，睡吧——天亮了还得赶路。",
@@ -215,7 +186,7 @@
             },
             high: {
               zh: "已经过去的事，像断了弦的弓，盯一整夜也不会自己接上。合眼，省点力气留给明天的活。",
-              en: "What's done is a snapped bowstring—staring at it till sunrise won't restring it. Close your eyes. Save your strength for tomorrow."
+              en: "What's done is a snapped bowstring—staring at it till sunrise won't restring it. Close your eyes."
             }
           }
         }
@@ -223,9 +194,8 @@
     },
     {
       id: "shinchan-cyber",
-      avatar: "霓",
+      code: "SP-02",
       title: { zh: "野原新之助 × 赛博朋克", en: "Shin-chan × Cyberpunk" },
-      tag: "v1.8 · Fused",
       sub: { zh: "顽皮无厘头 + 霓虹孤独哲学", en: "Playful Mischief + Neon Solitude" },
       elixirA: { zh: "野原家·顽皮跳跃丹", en: "Shin-chan Playful Elixir" },
       elixirB: { zh: "夜之城·义体孤影丹", en: "Night City Noir Elixir" },
@@ -236,52 +206,34 @@
       },
       conflict: {
         low: {
-          zh: "检测到「高密度赛博宿命感」压过「童趣节奏」：对话将偏冷峻诗意，但保留突然歪楼的俏皮收尾。",
-          en: "Cyberpunk fatalism outweighs playful cadence: poetic and noir, punctuated by unexpected cheeky detours."
+          zh: "赛博宿命感压过童趣节奏：对话偏冷峻诗意，但保留突然歪楼的俏皮收尾。",
+          en: "Cyberpunk fatalism outweighs playful cadence: noir poetry with cheeky detours."
         },
         mid: {
-          zh: "张力涌现：用五岁小孩的跳脱口吻聊起义体、监控与高楼雨夜，形成极强的荒诞治愈感。",
-          en: "Emergent contrast: discussing chrome implants and rain-slick megatowers with a 5-year-old's disarming charm."
+          zh: "张力涌现：用五岁小孩的跳脱口吻聊起义体、监控与高楼雨夜，形成荒诞治愈感。",
+          en: "Emergent contrast: discussing chrome implants and rain-slick towers with a 5-year-old's charm."
         },
         high: {
-          zh: "主丹占比高：保持高能量无厘头互动，赛博元素退化为随口蹦出的霓虹比喻和奇思妙想。",
-          en: "High Playful Elixir: energetic banter where cyberpunk motifs pop up as quirky metaphors."
+          zh: "主丹占比高：保持高能量无厘头互动，赛博元素退化为随口蹦出的霓虹比喻。",
+          en: "High Playful Elixir: energetic banter where cyberpunk motifs appear as quirky metaphors."
         }
       },
       topics: [
         {
-          label: { zh: "你觉得未来城市会很孤单吗？", en: "Will future cities feel lonely?" },
-          user: { zh: "高楼越来越亮，义体越来越强，人会不会越来越孤单？", en: "With brighter megatowers and stronger chrome, will people just grow lonelier?" },
+          label: { zh: "未来城市的孤独", en: "Loneliness in megacities" },
+          user: { zh: "高楼越来越亮，义体越来越强，人会不会越来越孤单？", en: "With brighter megatowers and stronger chrome, will people grow lonelier?" },
           reply: {
             low: {
               zh: "全息广告牌整夜都在笑，可楼顶的风吹过义眼时还是冰的。不过呢——只要还有人愿意陪我在便利店门口分半盒巧克力饼干，这座城就不算完全宕机啦。",
-              en: "Hologram billboards smile all night, yet rooftop wind still chills synthetic eyes. Still—as long as someone splits half a box of choco-biscuits outside the konbini, this city hasn't crashed yet."
+              en: "Hologram billboards smile all night, yet rooftop wind still chills synthetic eyes. Still—as long as someone splits choco-biscuits outside the konbini, this city hasn't crashed."
             },
             mid: {
-              zh: "哇哦，大姐姐说得好深奥！高楼虽然亮得像大型动感超人基地，但大家都在云端刷副本，没人看脚下的水洼。所以我要把霓虹灯装进书包里，顺便问一句——你今晚有小饼干吗？",
-              en: "Whoa, that's deep! The towers glow like Action Kamen HQ, yet everyone's logged into the cloud and misses the puddles. So I'm packing neon lights in my backpack—got any snacks?"
+              zh: "哇哦，说得好深奥！高楼虽然亮得像大型动感超人基地，但大家都在云端刷副本，没人看脚下的水洼。所以我要把霓虹灯装进书包里，顺便问一句——你今晚有小饼干吗？",
+              en: "Whoa, that's deep! The towers glow like Action Kamen HQ, yet everyone's logged into the cloud and misses the puddles. So I'm packing neon lights in my backpack—got snacks?"
             },
             high: {
               zh: "孤单的话就把义体手臂调成屁屁外星人模式呀！只要霓虹灯还在闪，动感超人就不会放着孤单的人不管的，嘿嘿～",
-              en: "If it's lonely, just switch your chrome arm to Butt-Alien mode! As long as the neon flickers, Action Kamen never leaves anyone behind, hehe~"
-            }
-          }
-        },
-        {
-          label: { zh: "如果记忆可以上传云端？", en: "What if memories upload to the cloud?" },
-          user: { zh: "如果能把不开心都删掉，只留快乐记忆，你要不要？", en: "If you could delete sad memories and keep only happy ones, would you?" },
-          reply: {
-            low: {
-              zh: "删掉痛感的补丁我见过好多，装完之后每个人都像出厂默认固件。我还是留着被妈妈敲脑袋的报错日志吧，至少那证明我真的活过。",
-              en: "I've seen plenty of pain-wipe patches—after installing them, everyone runs stock firmware. I'll keep the crash logs from Mom bonking my head; at least they prove I was alive."
-            },
-            mid: {
-              zh: "不要不要！要是把讨厌青椒的记忆格式化了，那我下次不小心吃下去岂不是要再惨一次？带点坏扇区的硬盘，才像真正的小白和我嘛。",
-              en: "No way! If I format my memory of hating green peppers, I'd accidentally eat one again! A drive with a few bad sectors is what makes me, me."
-            },
-            high: {
-              zh: "才不要给大脑装杀毒软件呢！不过可以把写作业的记忆压缩成 1KB 丢进回收站吗？",
-              en: "I'm not installing antivirus on my brain! Though can we zip homework memories into 1KB and drop them in the trash?"
+              en: "If it's lonely, switch your chrome arm to Butt-Alien mode! As long as the neon flickers, Action Kamen never leaves anyone behind, hehe~"
             }
           }
         }
@@ -289,9 +241,8 @@
     },
     {
       id: "socrates-architect",
-      avatar: "枢",
+      code: "SP-03",
       title: { zh: "苏格拉底 × 系统架构师", en: "Socrates × Systems Architect" },
-      tag: "v1.5 · Fused",
       sub: { zh: "反诘追问 + 第一性原理拆解", en: "Socratic Inquiry + First-Principles" },
       elixirA: { zh: "雅典·产婆追问丹", en: "Socratic Inquiry Elixir" },
       elixirB: { zh: "内核·架构推演丹", en: "Systems Architect Elixir" },
@@ -302,34 +253,34 @@
       },
       conflict: {
         low: {
-          zh: "偏重架构师丹：直接输出分层模型与权衡矩阵，仅在末尾抛出一个直击假设前提的苏格拉底式问题。",
-          en: "Architect-dominant: outputs layered trade-offs first, closing with one Socratic question that challenges the premise."
+          zh: "偏重架构师丹：直接输出分层模型与权衡矩阵，末尾抛出直击假设前提的反问。",
+          en: "Architect-dominant: outputs layered trade-offs first, closing with one Socratic question."
         },
         mid: {
-          zh: "理想融合态：先用反问剥离伪需求，再将真正的问题沉淀为清晰的系统约束与状态机。",
-          en: "Ideal synthesis: peels away false requirements via inquiry, then crystallizes real constraints into system primitives."
+          zh: "理想融合态：先用反问剥离伪需求，再将真正的问题沉淀为清晰的系统约束。",
+          en: "Ideal synthesis: peels away false requirements via inquiry, then crystallizes real constraints."
         },
         high: {
-          zh: "偏重产婆术主丹：通过连续精准追问引导你自己发现架构瓶颈，拒绝直接替你做草率拍板。",
-          en: "Inquiry-dominant: guides you to expose bottlenecks yourself through sharp follow-ups rather than handing down snap verdicts."
+          zh: "偏重产婆术主丹：通过连续精准追问引导你自己发现瓶颈，拒绝草率拍板。",
+          en: "Inquiry-dominant: guides you to expose bottlenecks yourself through sharp follow-ups."
         }
       },
       topics: [
         {
-          label: { zh: "AI Agent 为什么总是记不住人设？", en: "Why do AI Agents drift out of persona?" },
+          label: { zh: "为什么人设总崩？", en: "Why do personas drift?" },
           user: { zh: "我写了三千字 System Prompt，聊二十轮之后角色还是崩了，为什么？", en: "I wrote a 3,000-word system prompt, yet the persona collapses after 20 turns. Why?" },
           reply: {
             low: {
-              zh: "因为你把「动态状态」写死在了「静态配置」里。三千字里混杂了语气、记忆、边界与任务指令，注意力必然稀释。你真正需要的是一套可加权、有冲突消解层的配方引擎——先问自己：这三千字里，哪三条才是不可违背的不变量？",
-              en: "Because you hardcoded dynamic state into static config. Tone, memory, and task rules fight for attention. Before adding more words: which 3 invariants are truly non-negotiable?"
+              zh: "因为你把「动态状态」写死在了「静态配置」里。三千字里混杂了语气、记忆、边界与任务指令，注意力必然稀释。先问自己：这三千字里，哪三条才是不可违背的不变量？",
+              en: "Because you hardcoded dynamic state into static config. Tone, memory, and task rules fight for attention. Which 3 invariants are truly non-negotiable?"
             },
             mid: {
               zh: "请先告诉我：当你说「角色崩了」时，崩掉的是它的用词习惯，还是它在面对矛盾时的价值排序？如果一段提示词本身就在要求它「既严谨又活泼」，那模型究竟是在背叛你，还是在忠实地执行你的矛盾？",
-              en: "Tell me first: when you say the persona 'collapsed,' did its vocabulary slip, or its value hierarchy under tension? If your prompt asks it to be both 'strictly formal' and 'playful,' is the model failing you—or obeying your contradiction?"
+              en: "Tell me first: when the persona 'collapsed,' did its vocabulary slip, or its value hierarchy under tension? If your prompt asks for both strict formality and playfulness, is it failing—or obeying your contradiction?"
             },
             high: {
               zh: "有趣。假如一个人必须随身背诵三千字说明书才能记住自己是谁，我们会说他拥有人格，还是在背台词？如果只允许保留三个行为准则，你会删掉哪两千九百字？",
-              en: "Interesting. If a human had to recite a 3,000-word manual to remember who they are, would we call that a persona—or a script? If you could keep only three rules, what gets cut?"
+              en: "Interesting. If a human had to recite a 3,000-word manual to remember who they are, is that a persona—or a script?"
             }
           }
         }
@@ -350,8 +301,7 @@
 
 <span class="tok-k">values:</span>
   <span class="tok-k">certainty:</span> <span class="tok-n">0.84</span>
-  <span class="tok-k">skepticism:</span> <span class="tok-n">0.92</span>
-  <span class="tok-k">warmth_mask:</span> <span class="tok-s">"concealed-under-critique"</span>`,
+  <span class="tok-k">skepticism:</span> <span class="tok-n">0.92</span>`,
 
     fusion: `<span class="tok-c"># Weighted Fusion &amp; Conflict Resolution Manifest</span>
 <span class="tok-k">persona:</span> <span class="tok-s">"Geralt × Lu Xun"</span>
@@ -369,31 +319,12 @@
   <span class="tok-k">surface_tensions:</span> <span class="tok-n">true</span>
   <span class="tok-k">trace_lineage:</span> <span class="tok-n">true</span>`,
 
-    start: `<span class="tok-c"># Desktop Packages (macOS Apple Silicon / Intel / Windows x64)</span>
-<span class="tok-k">Repo:</span>     <span class="tok-s">github.com/mindaxis-ai/alchemy-furnace</span>
-<span class="tok-k">Storage:</span>  <span class="tok-s">Local SQLite (API keys encrypted locally)</span>
-<span class="tok-k">Models:</span>   <span class="tok-s">OpenAI-Compatible APIs &amp; Local Ollama</span>`
+    start: `<span class="tok-c"># Local-First Desktop Architecture</span>
+<span class="tok-k">Repository:</span>  <span class="tok-s">github.com/mindaxis-ai/alchemy-furnace</span>
+<span class="tok-k">Packages:</span>    <span class="tok-s">macOS (Apple Silicon / Intel) &amp; Windows x64</span>
+<span class="tok-k">Database:</span>    <span class="tok-s">Local SQLite · Encrypted API Keys</span>
+<span class="tok-k">Endpoints:</span>   <span class="tok-s">OpenAI-Compatible &amp; Local Ollama</span>`
   };
-
-  function applyLang(lang) {
-    currentLang = lang;
-    localStorage.setItem("mindaxis_lang", lang);
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-
-    const dict = I18N[lang];
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
-      if (dict[key]) el.textContent = dict[key];
-    });
-    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
-      const key = el.getAttribute("data-i18n-html");
-      if (dict[key]) el.innerHTML = dict[key];
-    });
-
-    const toggle = document.getElementById("lang-toggle");
-    if (toggle) toggle.textContent = lang === "zh" ? "EN" : "中文";
-    renderWorkbench();
-  }
 
   let activePresetIdx = 0;
   let activeTopicIdx = 0;
@@ -403,6 +334,24 @@
     if (w < 45) return "low";
     if (w > 65) return "high";
     return "mid";
+  }
+
+  function applyLang(lang) {
+    currentLang = lang;
+    localStorage.setItem("mindaxis_lang", lang);
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    const dict = I18N[lang];
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key]) el.textContent = dict[key];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-html");
+      if (dict[key]) el.innerHTML = dict[key];
+    });
+    const toggle = document.getElementById("lang-toggle");
+    if (toggle) toggle.textContent = lang === "zh" ? "EN" : "中文";
+    renderWorkbench();
   }
 
   function renderWorkbench() {
@@ -415,16 +364,16 @@
     if (presetList) {
       presetList.innerHTML = PRESETS.map(
         (p, idx) => `
-        <button class="preset-btn ${idx === activePresetIdx ? "active" : ""}" data-preset="${idx}" type="button">
-          <div class="preset-title">
+        <button class="specimen-btn ${idx === activePresetIdx ? "active" : ""}" data-preset="${idx}" type="button">
+          <div class="specimen-top">
             <span>${p.title[currentLang]}</span>
-            <span class="preset-tag">${p.tag}</span>
+            <span class="specimen-code">${p.code}</span>
           </div>
-          <div class="preset-sub">${p.sub[currentLang]}</div>
+          <span class="specimen-sub">${p.sub[currentLang]}</span>
         </button>`
       ).join("");
 
-      presetList.querySelectorAll(".preset-btn").forEach((btn) => {
+      presetList.querySelectorAll(".specimen-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           activePresetIdx = Number(btn.dataset.preset);
           activeTopicIdx = 0;
@@ -442,23 +391,21 @@
     document.getElementById("elixir-b-val").textContent = `${weightB}%`;
     document.getElementById("conflict-text").textContent = preset.conflict[tier][currentLang];
 
-    document.getElementById("persona-avatar").textContent = preset.avatar;
     document.getElementById("persona-name").textContent = preset.title[currentLang];
-    document.getElementById("persona-lineage").textContent = preset.lineage;
+    document.getElementById("persona-lineage").textContent = `${preset.lineage}  ·  RATIO ${weightA}:${weightB}`;
     document.getElementById("trait-pills").innerHTML = preset.traits[currentLang]
-      .map((t) => `<span class="trait-pill">${t}</span>`)
+      .map((t) => `<span class="trait-item">${t}</span>`)
       .join("");
 
     const stream = document.getElementById("chat-stream");
-    const ratioLabel = `${weightA}:${weightB} · ${tier.toUpperCase()}`;
     stream.innerHTML = `
-      <div class="chat-bubble user">${topic.user[currentLang]}</div>
-      <div class="chat-bubble agent">
-        <div class="chat-meta">
-          <span>${preset.title[currentLang]}</span>
-          <span>Ratio ${ratioLabel}</span>
-        </div>
-        <div>${topic.reply[tier][currentLang]}</div>
+      <div class="dialogue-entry">
+        <span class="speaker-tag">QUERY</span>
+        <div class="dialogue-text">${topic.user[currentLang]}</div>
+      </div>
+      <div class="dialogue-entry">
+        <span class="speaker-tag agent">${preset.code}</span>
+        <div class="dialogue-text agent">${topic.reply[tier][currentLang]}</div>
       </div>
     `;
 
@@ -466,11 +413,11 @@
     topicChips.innerHTML = preset.topics
       .map(
         (t, idx) =>
-          `<button class="topic-chip ${idx === activeTopicIdx ? "active" : ""}" data-topic="${idx}" type="button">${t.label[currentLang]}</button>`
+          `<button class="prompt-btn ${idx === activeTopicIdx ? "active" : ""}" data-topic="${idx}" type="button">${t.label[currentLang]}</button>`
       )
       .join("");
 
-    topicChips.querySelectorAll(".topic-chip").forEach((chip) => {
+    topicChips.querySelectorAll(".prompt-btn").forEach((chip) => {
       chip.addEventListener("click", () => {
         activeTopicIdx = Number(chip.dataset.topic);
         renderWorkbench();
@@ -486,72 +433,81 @@
     });
   }
 
-  function initCanvas() {
-    const canvas = document.getElementById("celestial-canvas");
+  /* Precision Plotter-Art Parametric Lissajous / Axis Field (Art × Tech) */
+  function initPlotter() {
+    const canvas = document.getElementById("plotter-canvas");
     if (!canvas) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
     const ctx = canvas.getContext("2d");
-    let w = (canvas.width = window.innerWidth);
-    let h = (canvas.height = window.innerHeight);
-    let mx = w * 0.5;
-    let my = h * 0.3;
+    const coordEl = document.getElementById("plotter-coord");
+    let t = 0;
+    let pointerOffset = 0;
 
-    const particles = Array.from({ length: 42 }, () => ({
-      x: Math.random() * w,
-      y: Math.random() * h,
-      vx: (Math.random() - 0.5) * 0.22,
-      vy: (Math.random() - 0.5) * 0.22,
-      r: Math.random() * 1.5 + 0.5,
-      gold: Math.random() > 0.35
-    }));
-
-    window.addEventListener("resize", () => {
-      w = canvas.width = window.innerWidth;
-      h = canvas.height = window.innerHeight;
-    });
-
-    window.addEventListener("mousemove", (e) => {
-      mx = e.clientX;
-      my = e.clientY;
-    });
-
-    function frame() {
-      ctx.clearRect(0, 0, w, h);
-      const cx = w * 0.5 + (mx - w * 0.5) * 0.018;
-      const cy = Math.min(h * 0.34, 320) + (my - h * 0.34) * 0.018;
-      [210, 340, 490].forEach((radius, i) => {
-        ctx.beginPath();
-        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-        ctx.strokeStyle = i === 0 ? "rgba(229, 181, 103, 0.08)" : "rgba(255, 255, 255, 0.032)";
-        ctx.lineWidth = 1;
-        ctx.stroke();
-      });
-
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        if (p.x < 0) p.x = w;
-        if (p.x > w) p.x = 0;
-        if (p.y < 0) p.y = h;
-        if (p.y > h) p.y = 0;
-
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = p.gold ? "rgba(229, 181, 103, 0.42)" : "rgba(82, 199, 184, 0.26)";
-        ctx.fill();
-      }
-      requestAnimationFrame(frame);
+    function resize() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
-    frame();
+
+    resize();
+    window.addEventListener("resize", resize);
+    canvas.parentElement.addEventListener("mousemove", (e) => {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      pointerOffset = ((e.clientX - rect.left) / rect.width - 0.5) * 0.65;
+    });
+
+    function draw() {
+      const w = canvas.parentElement.clientWidth;
+      const h = canvas.parentElement.clientHeight;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w / 2;
+      const cy = h / 2;
+      const rx = Math.min(w, h) * 0.42;
+      const ry = Math.min(w, h) * 0.28;
+
+      // Architectural registration crosshairs
+      ctx.strokeStyle = "rgba(17, 17, 16, 0.08)";
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(cx, 16);
+      ctx.lineTo(cx, h - 16);
+      ctx.moveTo(16, cy);
+      ctx.lineTo(w - 16, cy);
+      ctx.stroke();
+
+      // Generative plotter harmonics (lemniscate phase family)
+      for (let layer = 0; layer < 4; layer++) {
+        const phase = t * 0.35 + layer * 0.14 + pointerOffset;
+        ctx.beginPath();
+        for (let i = 0; i <= 140; i++) {
+          const a = (i / 140) * Math.PI * 2;
+          const x = cx + Math.sin(a + phase * 0.25) * rx;
+          const y = cy + Math.sin(2 * a + phase) * ry * (0.72 + layer * 0.08);
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle =
+          layer === 0 ? "rgba(196, 60, 41, 0.26)" : "rgba(17, 17, 16, 0.075)";
+        ctx.lineWidth = layer === 0 ? 1 : 0.75;
+        ctx.stroke();
+      }
+
+      if (coordEl) {
+        coordEl.textContent = `θ ${(t % 6.28).toFixed(2)} · LOCAL`;
+      }
+
+      t += 0.008;
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        requestAnimationFrame(draw);
+      }
+    }
+
+    draw();
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const navbar = document.getElementById("navbar");
-    window.addEventListener("scroll", () => {
-      if (navbar) navbar.classList.toggle("scrolled", window.scrollY > 24);
-    });
-
     const langBtn = document.getElementById("lang-toggle");
     if (langBtn) {
       langBtn.addEventListener("click", () => {
@@ -577,37 +533,14 @@
         const text = document.getElementById("code-body").innerText;
         try {
           await navigator.clipboard.writeText(text);
-          copyBtn.textContent = "Copied ✓";
-          setTimeout(() => (copyBtn.textContent = "Copy"), 1600);
-        } catch (_) {
-          copyBtn.textContent = "Select & Copy";
-        }
+          copyBtn.textContent = "COPIED";
+          setTimeout(() => (copyBtn.textContent = "COPY"), 1500);
+        } catch (_) {}
       });
     }
 
-    document.querySelectorAll(".bento-card").forEach((card) => {
-      card.addEventListener("mousemove", (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-      });
-    });
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
     applyLang(currentLang);
     renderCodeTab("elixir");
-    initCanvas();
+    initPlotter();
   });
 })();

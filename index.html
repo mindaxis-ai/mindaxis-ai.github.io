@@ -6,472 +6,379 @@
   <title>MindAxis 灵枢 — 开源 AI 人格系统与多智能体涌现实验室</title>
   <meta name="description" content="MindAxis（灵枢）是一个探索下一代本地优先 AI 人格系统与多智能体涌现的开源组织。旗下旗舰项目「炼丹炉 · Alchemy Furnace」将语言模式与人格特质抽象为可组合、可追溯的金丹。" />
   <meta property="og:title" content="MindAxis 灵枢 — Open Source AI Persona &amp; Emergence Lab" />
-  <meta property="og:description" content="让 AI 不止于回答，而是拥有可演化的灵魂。探索炼丹炉 Alchemy Furnace 与开放人格协议。" />
+  <meta property="og:description" content="让 AI 不止于回答，而是拥有可演化的灵魂。" />
   <meta property="og:url" content="https://mindaxis.pages.dev" />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://mindaxis.pages.dev/" />
-  <meta name="theme-color" content="#06070a" />
+  <meta name="theme-color" content="#f6f4ef" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="ambient-grid" aria-hidden="true"></div>
-  <canvas id="celestial-canvas" aria-hidden="true"></canvas>
+  <div class="frame">
+    <header class="masthead">
+      <a href="#top" class="masthead-brand" aria-label="MindAxis 灵枢">
+        <img src="assets/logo.svg" alt="MindAxis 灵枢 Logo" />
+        <span class="brand-name">MindAxis</span>
+        <span class="brand-cn">灵枢</span>
+      </a>
 
-  <div class="page-shell">
-    <header class="navbar" id="navbar">
-      <div class="nav-inner">
-        <a href="#top" class="brand-link" aria-label="MindAxis 灵枢">
-          <img src="assets/logo.svg" alt="MindAxis 灵枢 Logo" class="brand-mark" style="width:42px;height:28px;" />
-          <span class="brand-wordmark">
-            <span class="brand-en">MindAxis</span>
-            <span class="brand-zh">灵枢</span>
-          </span>
+      <nav class="masthead-nav" aria-label="主导航">
+        <a href="#playground" data-i18n="nav.playground">01 / 炼丹实验台</a>
+        <a href="#capabilities" data-i18n="nav.capabilities">02 / 核心能力</a>
+        <a href="#architecture" data-i18n="nav.architecture">03 / 工程架构</a>
+        <a href="#ecosystem" data-i18n="nav.ecosystem">04 / 开源版图</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <button class="lang-btn" id="lang-toggle" type="button">EN</button>
+        <a class="gh-link" href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <span aria-hidden="true">↗</span>
         </a>
-
-        <nav class="nav-links" aria-label="主导航">
-          <a href="#playground" data-i18n="nav.playground">炼丹演示</a>
-          <a href="#capabilities" data-i18n="nav.capabilities">核心能力</a>
-          <a href="#architecture" data-i18n="nav.architecture">工程架构</a>
-          <a href="#ecosystem" data-i18n="nav.ecosystem">开源生态</a>
-        </nav>
-
-        <div class="nav-actions">
-          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch Language">EN</button>
-          <a class="gh-pill" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-            </svg>
-            <span>Star</span>
-            <span class="gh-star-count" id="gh-star-count">GitHub</span>
-          </a>
-        </div>
       </div>
     </header>
 
     <main id="top">
       <section class="hero">
-        <div class="container">
-          <a href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer" class="hero-badge">
-            <span class="badge-dot">OPEN SOURCE</span>
-            <span data-i18n="hero.badge">Alchemy Furnace 炼丹炉 · 本地优先 AI 人格工作台现已开源 →</span>
-          </a>
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <span class="seal-mark">灵枢</span>
+            <span data-i18n="hero.kicker">OPEN SOURCE PERSONA RESEARCH · LOCAL-FIRST</span>
+          </div>
 
-          <h1 class="hero-title" data-i18n-html="hero.title">
-            让 AI 不止于回答，<br />而是拥有<span class="gold-gradient">可演化的灵魂</span>
-          </h1>
+          <div>
+            <h1 class="hero-title" data-i18n-html="hero.title">
+              让 AI 不止于回答，<br />而成为<em>可演化</em>的灵魂。
+            </h1>
+          </div>
 
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
+          <p class="hero-lead" data-i18n="hero.lead">
             MindAxis（灵枢）是一个探索下一代 AI 人格系统与多智能体涌现的开源组织。我们将语言节奏、价值取向与思维习惯抽象为可组合、可追溯的「金丹」，在本地构建真正鲜活的数字个体。
           </p>
 
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
+          <div class="hero-actions">
+            <a class="btn btn-ink" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
               <span data-i18n="hero.ctaPrimary">探索炼丹炉 Alchemy Furnace</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span aria-hidden="true">→</span>
             </a>
-            <a class="btn btn-secondary" href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span data-i18n="hero.ctaSecondary">浏览 GitHub 组织</span>
-            </a>
+            <a class="btn btn-outline" href="#playground" data-i18n="hero.ctaSecondary">进入交互实验台</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <div class="aside-logo-stage">
+            <canvas id="plotter-canvas" class="plotter-canvas" aria-hidden="true"></canvas>
+            <img src="assets/logo.svg" alt="MindAxis Calligraphic Axis" class="stage-logo" />
+            <div class="aside-caption">
+              <span>AXIS 21°</span>
+              <span id="plotter-coord">θ 0.00 · LOCAL</span>
+            </div>
           </div>
 
-          <div class="tech-strip">
-            <span class="tech-item"><span class="dot"></span>Local-First SQLite</span>
-            <span class="tech-item"><span class="dot"></span>Go + Wails Desktop</span>
-            <span class="tech-item"><span class="dot"></span>Python Synthesis Engine</span>
-            <span class="tech-item"><span class="dot"></span>Next.js Interface</span>
-            <span class="tech-item"><span class="dot"></span>OpenAI-Compatible</span>
-            <span class="tech-item"><span class="dot"></span>macOS &amp; Windows</span>
+          <div class="aside-meta">
+            <div class="meta-row">
+              <span>FLAGSHIP</span>
+              <span>Alchemy Furnace 炼丹炉</span>
+            </div>
+            <div class="meta-row">
+              <span>RUNTIME</span>
+              <span>Go · Wails · Python · Next.js</span>
+            </div>
+            <div class="meta-row">
+              <span>STORAGE</span>
+              <span>Local SQLite (Encrypted)</span>
+            </div>
+            <div class="meta-row">
+              <span>PLATFORMS</span>
+              <span>macOS (ARM/Intel) · Win x64</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <div class="section-bar" id="playground">
+        <div class="section-bar-left">
+          <span class="sec-num">01</span>
+          <h2 class="sec-heading" data-i18n="play.heading">炼丹实验台 · 人格融合与冲突显影</h2>
+        </div>
+        <span class="sec-note" data-i18n="play.note">DRAG RATIO TO OBSERVE EMERGENT CADENCE</span>
+      </div>
+
+      <section class="lab-grid">
+        <div class="lab-controls">
+          <div class="control-block">
+            <div class="micro-label" data-i18n="play.presetsLabel">SPECIMENS / 融合样本</div>
+            <div class="specimen-list" id="preset-list"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="micro-label" data-i18n="play.mixerLabel">RATIO INSTRUMENT / 权重配比</div>
+            <div class="ratio-readout">
+              <span id="elixir-a-name">主丹</span>
+              <strong id="elixir-a-val">60%</strong>
+            </div>
+            <input type="range" min="20" max="80" value="60" class="ratio-slider" id="weight-slider" aria-label="Elixir weight balance" />
+            <div class="ratio-readout">
+              <span id="elixir-b-name">辅丹</span>
+              <strong id="elixir-b-val">40%</strong>
+            </div>
+            <div class="ratio-ticks">
+              <span>20:80</span>
+              <span>50:50</span>
+              <span>80:20</span>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="micro-label" data-i18n="play.conflictLabel">TENSION LOG / 冲突观测</div>
+            <p class="tension-note" id="conflict-text"></p>
+          </div>
+        </div>
+
+        <div class="lab-transcript">
+          <div class="transcript-head">
+            <div>
+              <div class="transcript-title" id="persona-name"></div>
+              <div class="transcript-lineage" id="persona-lineage"></div>
+            </div>
+            <div class="trait-list" id="trait-pills"></div>
+          </div>
+
+          <div class="transcript-body" id="chat-stream"></div>
+
+          <div class="transcript-foot">
+            <span class="micro-label prompt-prefix" data-i18n="play.topicLabel">PROMPT:</span>
+            <div id="topic-chips" class="topic-chips"></div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="playground">
-        <div class="container">
-          <div class="section-header center reveal">
-            <div class="eyebrow" data-i18n="play.eyebrow">Interactive Persona Synthesis</div>
-            <h2 class="section-title" data-i18n="play.title">把「人格」拆成可组合的金丹，观察碰撞与涌现</h2>
-            <p class="section-desc" data-i18n="play.desc">
-              不再把角色锁死在一段静态 Prompt 里。拖动下方金丹权重，直观感受不同语言配方在炼丹炉中的融合、张力冲突与围炉论道表现。
-            </p>
+      <div class="section-bar" id="capabilities">
+        <div class="section-bar-left">
+          <span class="sec-num">02</span>
+          <h2 class="sec-heading" data-i18n="cap.heading">核心能力 · 面向长期演化的人格工程</h2>
+        </div>
+        <span class="sec-note">6 SYSTEM PRIMITIVES</span>
+      </div>
+
+      <section class="index-table">
+        <article class="index-row">
+          <span class="row-num">01</span>
+          <h3 class="row-title" data-i18n="cap.c1.title">金丹炼制与女娲蒸馏</h3>
+          <p class="row-desc" data-i18n="cap.c1.desc">
+            金丹不是一句空泛的风格形容词，而是可编辑的结构化语言配方：记录常用词、句式节奏、判断习惯、反感表达、知识偏好与边界。既可手工精雕，也能通过女娲蒸馏从已有文本提炼可审阅草稿。
+          </p>
+          <span class="row-spec">STRUCTURED RECIPE<br />NUWA DISTILLATION</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">02</span>
+          <h3 class="row-title" data-i18n="cap.c2.title">道人府：活体角色塑造</h3>
+          <p class="row-desc" data-i18n="cap.c2.desc">
+            为每位道人独立配置身份、基础性格、头像、模型与记忆设置。服丹时自由指定权重与先后顺序，系统将基础人格与绑定金丹合成为持续演化的运行时规则。
+          </p>
+          <span class="row-spec">WEIGHTED BINDING<br />PERSISTENT MEMORY</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">03</span>
+          <h3 class="row-title" data-i18n="cap.c3.title">人格融合与冲突显影</h3>
+          <p class="row-desc" data-i18n="cap.c3.desc">
+            多枚金丹并非机械拼接提示词，而是按权重和顺序生成全新行为规则，并主动标注句式长短、确定性、幽默方式与价值判断矛盾，让角色混搭成为可观察的实验过程。
+          </p>
+          <span class="row-spec">CONFLICT RADAR<br />EMERGENT RULES</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">04</span>
+          <h3 class="row-title" data-i18n="cap.c4.title">对谈与围炉论道</h3>
+          <p class="row-desc" data-i18n="cap.c4.desc">
+            支持一对一长期陪伴对话，也支持邀请多个道人围坐同一间房围绕共同议题交锋。不同经验与说话方式带来的误解、反驳、接话与共鸣，都会沉淀为下一次创作的材料。
+          </p>
+          <span class="row-spec">1-ON-1 DIALOGUE<br />MULTI-AGENT SALON</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">05</span>
+          <h3 class="row-title" data-i18n="cap.c5.title">可追溯的演化血统</h3>
+          <p class="row-desc" data-i18n="cap.c5.desc">
+            金丹、丹方版本、服用记录与融合来源均可完整回溯，如同人格世界的版本控制。金丹可作为消耗品吸收，同时永久留存已吸收能力与历史脉络。
+          </p>
+          <span class="row-spec">VERSION LINEAGE<br />PROVENANCE LOG</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">06</span>
+          <h3 class="row-title" data-i18n="cap.c6.title">本地优先与数据主权</h3>
+          <p class="row-desc" data-i18n="cap.c6.desc">
+            基于 Wails 原生桌面运行于 macOS（Apple Silicon / Intel）与 Windows x64。数据默认存于本地 SQLite，API Key 加密保存，自由接入任意 OpenAI 兼容接口或本地模型。
+          </p>
+          <span class="row-spec">LOCAL SQLITE<br />ENCRYPTED KEYS</span>
+        </article>
+      </section>
+
+      <div class="section-bar" id="architecture">
+        <div class="section-bar-left">
+          <span class="sec-num">03</span>
+          <h2 class="sec-heading" data-i18n="arch.heading">工程架构 · 轻量原生桌面与解耦合成管线</h2>
+        </div>
+        <span class="sec-note">GO / PYTHON / NEXT.JS</span>
+      </div>
+
+      <section class="arch-split">
+        <div class="arch-stack">
+          <div class="arch-tier">
+            <span class="tier-idx">L1</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l1.name">交互界面层 · Studio UI</div>
+              <div class="tier-desc" data-i18n="arch.l1.desc">丹房编辑、道人府管理、融合血统图谱与围炉论道对话流</div>
+            </div>
+            <span class="tier-tech">Next.js</span>
           </div>
 
-          <div class="workbench-shell reveal">
-            <div class="window-bar">
-              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <div class="window-title">Alchemy Furnace — Persona Workbench</div>
-              <div class="window-status" data-i18n="play.status">Local Engine Ready</div>
+          <div class="arch-tier">
+            <span class="tier-idx">L2</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l2.name">桌面与业务编排层 · Native Core</div>
+              <div class="tier-desc" data-i18n="arch.l2.desc">跨平台原生外壳、版本追踪、加密密钥库与本地 SQLite 持久化</div>
             </div>
-
-            <div class="workbench-body">
-              <aside class="workbench-sidebar">
-                <div>
-                  <div class="panel-label" data-i18n="play.presetsLabel">经典融合丹方 · Presets</div>
-                  <div class="preset-list" id="preset-list"></div>
-                </div>
-
-                <div>
-                  <div class="panel-label" data-i18n="play.mixerLabel">服丹权重调谐 · Weight Tuning</div>
-                  <div class="elixir-mixer">
-                    <div class="mixer-row">
-                      <div class="mixer-head">
-                        <span class="mixer-name" id="elixir-a-name">主丹</span>
-                        <span class="mixer-val" id="elixir-a-val">60%</span>
-                      </div>
-                      <input type="range" min="20" max="80" value="60" class="mixer-slider" id="weight-slider" aria-label="Elixir weight balance" />
-                    </div>
-                    <div class="mixer-row">
-                      <div class="mixer-head">
-                        <span class="mixer-name" id="elixir-b-name">辅丹</span>
-                        <span class="mixer-val" id="elixir-b-val">40%</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="conflict-box">
-                  <strong data-i18n="play.conflictLabel">⚡ Conflict Radar · 表达张力检测</strong>
-                  <span id="conflict-text"></span>
-                </div>
-              </aside>
-
-              <div class="workbench-stage">
-                <div class="persona-header">
-                  <div class="persona-id">
-                    <div class="persona-avatar" id="persona-avatar">剑</div>
-                    <div>
-                      <div class="persona-name" id="persona-name"></div>
-                      <div class="persona-lineage" id="persona-lineage"></div>
-                    </div>
-                  </div>
-                  <div class="trait-pills" id="trait-pills"></div>
-                </div>
-
-                <div class="chat-stream" id="chat-stream"></div>
-
-                <div class="topic-bar">
-                  <span class="panel-label" style="margin: 0 6px 0 0;" data-i18n="play.topicLabel">论道议题:</span>
-                  <div id="topic-chips" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
-                </div>
-              </div>
-            </div>
+            <span class="tier-tech">Go · Wails</span>
           </div>
+
+          <div class="arch-tier">
+            <span class="tier-idx">L3</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l3.name">人格合成引擎 · Synthesis Engine</div>
+              <div class="tier-desc" data-i18n="arch.l3.desc">女娲文本蒸馏、加权丹方融合、冲突检测与行为规则涌现</div>
+            </div>
+            <span class="tier-tech">Python</span>
+          </div>
+
+          <div class="arch-tier">
+            <span class="tier-idx">L4</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l4.name">模型网关层 · Model Gateway</div>
+              <div class="tier-desc" data-i18n="arch.l4.desc">统一接入 OpenAI 兼容接口、DeepSeek、Claude 及本地 Ollama</div>
+            </div>
+            <span class="tier-tech">OpenAI API</span>
+          </div>
+        </div>
+
+        <div class="code-monolith">
+          <div class="code-bar">
+            <div class="code-tabs" role="tablist">
+              <button class="code-tab active" data-tab="elixir" type="button">elixir.yaml</button>
+              <button class="code-tab" data-tab="fusion" type="button">fusion.yaml</button>
+              <button class="code-tab" data-tab="start" type="button">overview.yaml</button>
+            </div>
+            <button class="copy-btn" id="copy-code-btn" type="button">COPY</button>
+          </div>
+          <pre class="code-pre" id="code-body"></pre>
         </div>
       </section>
 
-      <section class="section" id="capabilities">
-        <div class="container">
-          <div class="section-header reveal">
-            <div class="eyebrow" data-i18n="cap.eyebrow">Core Capabilities</div>
-            <h2 class="section-title" data-i18n="cap.title">面向长期演化的人格工程工作台</h2>
-            <p class="section-desc" data-i18n="cap.desc">
-              从文本蒸馏、结构化配方、权重融合到多角色圆桌，炼丹炉把原本不可控的玄学提示词，转化为可沉淀、可回溯的工程资产。
+      <div class="section-bar" id="ecosystem">
+        <div class="section-bar-left">
+          <span class="sec-num">04</span>
+          <h2 class="sec-heading" data-i18n="eco.heading">开源版图 · MindAxis 组织生态</h2>
+        </div>
+        <span class="sec-note">OPEN SOURCE COLLECTIVE</span>
+      </div>
+
+      <section class="eco-grid">
+        <article class="eco-cell">
+          <div>
+            <div class="eco-status live">01 / ACTIVE FLAGSHIP</div>
+            <div class="eco-title">alchemy-furnace</div>
+            <p class="eco-desc" data-i18n="eco.r1.desc">
+              本地优先 AI 人格塑造桌面工作台。以金丹炼制、道人塑造、加权融合与围炉论道为核心，提供 macOS 与 Windows 安装包。
             </p>
           </div>
+          <a class="eco-link" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
+            <span>View Repository</span>
+            <span>↗</span>
+          </a>
+        </article>
 
-          <div class="bento-grid">
-            <article class="bento-card span-7 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v6m0 0a4 4 0 1 0 4 4m-4-4a4 4 0 1 1-4 4"/><circle cx="12" cy="14" r="7"/></svg>
-                </div>
-                <span class="card-num">01 / ELIXIR REFINING</span>
-              </div>
-              <h3 data-i18n="cap.c1.title">金丹炼制与「女娲蒸馏」</h3>
-              <p data-i18n="cap.c1.desc">
-                金丹不是一句空泛的风格标签，而是结构化的语言配方：精确刻画常用词、句式节奏、判断习惯、反感表达、知识偏好与示例对话。支持手工精雕，也可通过女娲蒸馏从已有文本一键提炼可审阅草稿。
-              </p>
-              <div class="card-tags">
-                <span class="mini-tag">Structured Recipe</span>
-                <span class="mini-tag">Nuwa Distillation</span>
-                <span class="mini-tag">Skill Compatible</span>
-              </div>
-            </article>
-
-            <article class="bento-card span-5 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
-                </div>
-                <span class="card-num">02 / PERSONA FORGING</span>
-              </div>
-              <h3 data-i18n="cap.c2.title">道人府：活体角色塑造</h3>
-              <p data-i18n="cap.c2.desc">
-                为每位道人独立配置身份、基础性格、头像、模型路由与长期记忆。服丹时自由编排权重与先后顺序，系统自动合成为稳定的运行时人格规则。
-              </p>
-              <div class="card-tags">
-                <span class="mini-tag">Weighted Binding</span>
-                <span class="mini-tag">Per-Agent Memory</span>
-              </div>
-            </article>
-
-            <article class="bento-card span-5 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>
-                </div>
-                <span class="card-num">03 / PERSONA FUSION</span>
-              </div>
-              <h3 data-i18n="cap.c3.title">人格融合与冲突显影</h3>
-              <p data-i18n="cap.c3.desc">
-                多枚金丹并非机械拼接，而是依据权重与顺序生成全新行为规则，并主动标注句式长短、确定性、幽默方式与价值观矛盾，让角色混搭变得可观察、可迭代。
-              </p>
-              <div class="card-tags">
-                <span class="mini-tag">Conflict Detection</span>
-                <span class="mini-tag">Emergent Rules</span>
-              </div>
-            </article>
-
-            <article class="bento-card span-7 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                </div>
-                <span class="card-num">04 / FIRESIDE ROUNDTABLE</span>
-              </div>
-              <h3 data-i18n="cap.c4.title">一对一深谈与「围炉论道」</h3>
-              <p data-i18n="cap.c4.desc">
-                既可以与单一角色长期共处、持续对话，也能邀请杰洛特、鲁迅、小新或你的原创角色围坐同一间房围绕共同议题交锋。误解、反驳、接话与意外共鸣都会成为下一次创作的养分。
-              </p>
-              <div class="card-tags">
-                <span class="mini-tag">Multi-Agent Salon</span>
-                <span class="mini-tag">1-on-1 Companion</span>
-                <span class="mini-tag">Creative Ideation</span>
-              </div>
-            </article>
-
-            <article class="bento-card span-6 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
-                </div>
-                <span class="card-num">05 / TRACEABLE LINEAGE</span>
-              </div>
-              <h3 data-i18n="cap.c5.title">可追溯的演化血统</h3>
-              <p data-i18n="cap.c5.desc">
-                每一枚金丹的丹方版本、服用历史与融合来源均完整记录，如同人格世界的 Git 历史。金丹可作为消耗品吸收，同时永久留存演化脉络与回滚能力。
-              </p>
-            </article>
-
-            <article class="bento-card span-6 reveal">
-              <div class="card-index">
-                <div class="card-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                </div>
-                <span class="card-num">06 / LOCAL-FIRST PRIVACY</span>
-              </div>
-              <h3 data-i18n="cap.c6.title">本地优先与数据主权</h3>
-              <p data-i18n="cap.c6.desc">
-                基于 Wails 原生桌面运行于 macOS（Apple Silicon / Intel）与 Windows x64。全部对话与丹方默认存储在本地 SQLite，API Key 加密保存，自由接入任意 OpenAI 兼容或本地模型。
-              </p>
-            </article>
+        <article class="eco-cell">
+          <div>
+            <div class="eco-status">02 / IN PROGRESS</div>
+            <div class="eco-title">elixir-skill-bridge</div>
+            <p class="eco-desc" data-i18n="eco.r2.desc">
+              打通社区 Agent Skill 与金丹配方格式，支持将外部提示词工程与互联网人物语料一键导入并蒸馏为可复用金丹。
+            </p>
           </div>
-        </div>
+          <a class="eco-link" href="https://github.com/mindaxis-ai/alchemy-furnace/issues" target="_blank" rel="noopener noreferrer">
+            <span>Explore Issues</span>
+            <span>↗</span>
+          </a>
+        </article>
+
+        <article class="eco-cell">
+          <div>
+            <div class="eco-status">03 / OPEN PROTOCOL</div>
+            <div class="eco-title">mindaxis-persona-spec</div>
+            <p class="eco-desc" data-i18n="eco.r3.desc">
+              探索跨模型、跨框架的可移植人格描述与演化血统规范，让精心养成的数字个体不再被绑定在单一平台。
+            </p>
+          </div>
+          <a class="eco-link" href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">
+            <span>Join MindAxis</span>
+            <span>↗</span>
+          </a>
+        </article>
       </section>
 
-      <section class="section" id="architecture">
-        <div class="container">
-          <div class="section-header reveal">
-            <div class="eyebrow" data-i18n="arch.eyebrow">Architecture &amp; Spec</div>
-            <h2 class="section-title" data-i18n="arch.title">轻量原生桌面架构，清晰解耦的人格合成管线</h2>
-            <p class="section-desc" data-i18n="arch.desc">
-              Go 负责桌面运行时与状态编排，Python 专注语言模式蒸馏与合成引擎，Next.js 提供顺滑交互体验，兼顾工程性能与 AI 生态扩展性。
-            </p>
-          </div>
-
-          <div class="arch-grid">
-            <div class="arch-panel reveal">
-              <div class="arch-layer">
-                <div class="layer-left">
-                  <span class="layer-name" data-i18n="arch.l1.name">交互界面层 · Studio UI</span>
-                  <span class="layer-detail" data-i18n="arch.l1.desc">丹房编辑、道人府管理、融合图谱与围炉论道实时对话流</span>
-                </div>
-                <span class="layer-stack">Next.js · React</span>
-              </div>
-              <div class="arch-connector" aria-hidden="true"><span></span></div>
-
-              <div class="arch-layer">
-                <div class="layer-left">
-                  <span class="layer-name" data-i18n="arch.l2.name">桌面与业务编排层 · Native Core</span>
-                  <span class="layer-detail" data-i18n="arch.l2.desc">跨平台原生外壳、版本追踪、加密密钥库与本地 SQLite 持久化</span>
-                </div>
-                <span class="layer-stack">Go · Wails · SQLite</span>
-              </div>
-              <div class="arch-connector" aria-hidden="true"><span></span></div>
-
-              <div class="arch-layer">
-                <div class="layer-left">
-                  <span class="layer-name" data-i18n="arch.l3.name">人格合成引擎 · Synthesis Engine</span>
-                  <span class="layer-detail" data-i18n="arch.l3.desc">女娲文本蒸馏、加权丹方融合、风格冲突检测与规则涌现</span>
-                </div>
-                <span class="layer-stack">Python · NLP</span>
-              </div>
-              <div class="arch-connector" aria-hidden="true"><span></span></div>
-
-              <div class="arch-layer">
-                <div class="layer-left">
-                  <span class="layer-name" data-i18n="arch.l4.name">模型网关层 · Model Gateway</span>
-                  <span class="layer-detail" data-i18n="arch.l4.desc">无缝适配 OpenAI / DeepSeek / Claude 兼容接口与本地 Ollama</span>
-                </div>
-                <span class="layer-stack">BYO API · Local LLM</span>
-              </div>
-            </div>
-
-            <div class="code-panel reveal">
-              <div class="code-header">
-                <div class="code-tabs" role="tablist">
-                  <button class="code-tab active" data-tab="elixir" type="button">elixir.yaml</button>
-                  <button class="code-tab" data-tab="fusion" type="button">fusion.yaml</button>
-                  <button class="code-tab" data-tab="start" type="button">quick-start.sh</button>
-                </div>
-                <button class="copy-btn" id="copy-code-btn" type="button">Copy</button>
-              </div>
-              <pre class="code-body" id="code-body"></pre>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="ecosystem">
-        <div class="container">
-          <div class="section-header center reveal">
-            <div class="eyebrow" data-i18n="eco.eyebrow">MindAxis Ecosystem</div>
-            <h2 class="section-title" data-i18n="eco.title">围绕人格演化的开源版图</h2>
-            <p class="section-desc" data-i18n="eco.desc">
-              MindAxis（灵枢）不止于单一工具，我们正逐步构建从桌面工作台、技能互操作到开放人格规范的完整开源生态。
-            </p>
-          </div>
-
-          <div class="repo-grid">
-            <article class="repo-card reveal">
-              <div>
-                <div class="repo-top">
-                  <span class="status-badge status-live">Active · Flagship</span>
-                  <span style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);">Go / Python / Next.js</span>
-                </div>
-                <div class="repo-name">mindaxis-ai/alchemy-furnace</div>
-                <p class="repo-desc" data-i18n="eco.r1.desc">
-                  本地优先 AI 人格塑造桌面工作台。以金丹炼制、道人塑造、加权融合与围炉论道为核心，支持 macOS 与 Windows。
-                </p>
-              </div>
-              <div class="repo-foot">
-                <span id="repo-stars-inline">Open Source</span>
-                <a class="repo-link" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
-                  GitHub →
-                </a>
-              </div>
-            </article>
-
-            <article class="repo-card reveal">
-              <div>
-                <div class="repo-top">
-                  <span class="status-badge status-next">In Progress</span>
-                  <span style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);">Skills / MCP Bridge</span>
-                </div>
-                <div class="repo-name">Elixir × Skill Bridge</div>
-                <p class="repo-desc" data-i18n="eco.r2.desc">
-                  打通社区 Agent Skill 与金丹配方格式，支持将外部提示词工程与互联网人物语料一键导入并蒸馏为可复用金丹。
-                </p>
-              </div>
-              <div class="repo-foot">
-                <span>Roadmap Q1–Q2</span>
-                <a class="repo-link" href="https://github.com/mindaxis-ai/alchemy-furnace/issues" target="_blank" rel="noopener noreferrer">
-                  RFC &amp; Issues →
-                </a>
-              </div>
-            </article>
-
-            <article class="repo-card reveal">
-              <div>
-                <div class="repo-top">
-                  <span class="status-badge status-plan">Vision</span>
-                  <span style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);">Open Standard</span>
-                </div>
-                <div class="repo-name">MindAxis Persona Protocol</div>
-                <p class="repo-desc" data-i18n="eco.r3.desc">
-                  探索跨模型、跨框架的可移植人格描述与演化血统协议，让精心养成的数字个体不再被绑定在单一平台。
-                </p>
-              </div>
-              <div class="repo-foot">
-                <span>Community Driven</span>
-                <a class="repo-link" href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">
-                  Join Org →
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="cta-banner reveal">
-            <h2 data-i18n="cta.title">造一尊丹炉，让未曾谋面的灵魂在此围炉夜话</h2>
-            <p data-i18n="cta.desc">
-              欢迎每一位对 AI 人格、Agent 交互与提示词工程着迷的开发者与创作者加入 MindAxis，试用、提 Issue 或点亮一颗 Star。
-            </p>
-            <div class="hero-cta" style="margin-bottom:0;">
-              <a class="btn btn-primary" href="https://github.com/mindaxis-ai/alchemy-furnace/releases" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="cta.download">下载桌面安装包 (macOS / Win)</span>
-              </a>
-              <a class="btn btn-secondary" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="cta.star">在 GitHub 上点亮 Star</span>
-              </a>
-            </div>
-          </div>
+      <section class="closing-band">
+        <h2 class="closing-quote" data-i18n="cta.title">造一尊丹炉，让原本不会相遇的灵魂在此围炉夜话。</h2>
+        <div class="hero-actions">
+          <a class="btn btn-ink" href="https://github.com/mindaxis-ai/alchemy-furnace/releases" target="_blank" rel="noopener noreferrer" data-i18n="cta.download">下载桌面安装包 →</a>
+          <a class="btn btn-outline" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer" data-i18n="cta.star">GitHub Star</a>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a href="#top" class="brand-link">
-              <img src="assets/logo.svg" alt="MindAxis 灵枢 Logo" class="brand-mark" style="width:42px;height:28px;" />
-              <span class="brand-wordmark">
-                <span class="brand-en">MindAxis</span>
-                <span class="brand-zh">灵枢</span>
-              </span>
-            </a>
-            <p data-i18n="footer.desc">
-              本地优先的开源 AI 人格研究与工程组织。探索可组合、可追溯、可涌现的数字灵魂。
-            </p>
-          </div>
-
-          <div class="footer-col">
-            <h4 data-i18n="footer.projects">开源项目</h4>
-            <ul>
-              <li><a href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">Alchemy Furnace 炼丹炉</a></li>
-              <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/releases" target="_blank" rel="noopener noreferrer">Desktop Releases</a></li>
-              <li><a href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">MindAxis Organization</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h4 data-i18n="footer.resources">资源导航</h4>
-            <ul>
-              <li><a href="#playground" data-i18n="nav.playground">炼丹演示</a></li>
-              <li><a href="#capabilities" data-i18n="nav.capabilities">核心能力</a></li>
-              <li><a href="#architecture" data-i18n="nav.architecture">工程架构</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h4 data-i18n="footer.community">参与贡献</h4>
-            <ul>
-              <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
-              <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/pulls" target="_blank" rel="noopener noreferrer">Pull Requests</a></li>
-              <li><a href="https://github.com/yusanwen-code" target="_blank" rel="noopener noreferrer">Maintainer · @yusanwen-code</a></li>
-            </ul>
-          </div>
+    <footer>
+      <div class="colophon">
+        <div>
+          <img src="assets/logo.svg" alt="MindAxis 灵枢" class="footer-logo" />
+          <p class="footer-tagline" data-i18n="footer.desc">
+            MindAxis（灵枢）是一个本地优先的开源 AI 人格研究与工程组织。
+          </p>
         </div>
 
-        <div class="footer-bottom">
-          <span>© 2026 MindAxis (灵枢) Open Source Collective. All rights reserved.</span>
-          <span style="font-family:var(--font-mono);">mindaxis.pages.dev · Cloudflare Pages</span>
+        <div>
+          <h4 data-i18n="footer.projects">Projects</h4>
+          <ul>
+            <li><a href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">Alchemy Furnace 炼丹炉</a></li>
+            <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/releases" target="_blank" rel="noopener noreferrer">Desktop Releases</a></li>
+            <li><a href="https://github.com/mindaxis-ai" target="_blank" rel="noopener noreferrer">MindAxis Organization</a></li>
+          </ul>
         </div>
+
+        <div>
+          <h4 data-i18n="footer.resources">Index</h4>
+          <ul>
+            <li><a href="#playground" data-i18n="nav.playground">01 / 炼丹实验台</a></li>
+            <li><a href="#capabilities" data-i18n="nav.capabilities">02 / 核心能力</a></li>
+            <li><a href="#architecture" data-i18n="nav.architecture">03 / 工程架构</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer.community">Community</h4>
+          <ul>
+            <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/issues" target="_blank" rel="noopener noreferrer">Issues &amp; Discussions</a></li>
+            <li><a href="https://github.com/mindaxis-ai/alchemy-furnace/pulls" target="_blank" rel="noopener noreferrer">Pull Requests</a></li>
+            <li><a href="https://github.com/yusanwen-code" target="_blank" rel="noopener noreferrer">@yusanwen-code</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="colophon-bar">
+        <span>© 2026 MindAxis (灵枢) Open Source Collective</span>
+        <span>Cloudflare Pages · GitHub Pages</span>
       </div>
     </footer>
   </div>
