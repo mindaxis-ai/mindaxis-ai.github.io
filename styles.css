@@ -1078,3 +1078,108 @@ a {
   font-size: 11px;
   color: var(--seal);
 }
+
+/* Header Contact Button & Unified Contact Sheet */
+.contact-nav-btn {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 18px;
+  border: none;
+  border-left: 1px solid var(--rule);
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+.contact-nav-btn:hover {
+  background: var(--paper-alt);
+  color: var(--seal);
+}
+.contact-sheet {
+  width: 100%;
+  max-width: 600px;
+  background: var(--paper-white);
+  border: 1px solid var(--ink);
+}
+.contact-sheet-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+}
+.contact-qr-col {
+  padding: 22px;
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.contact-qr-col .qr-img {
+  width: 168px;
+  height: 168px;
+}
+.contact-qr-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+.contact-qr-meta strong {
+  font-size: 13px;
+  color: var(--ink);
+}
+.contact-list-col {
+  display: flex;
+  flex-direction: column;
+}
+.contact-row {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "label act" "val act";
+  align-items: center;
+  gap: 4px 14px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--rule);
+}
+.contact-row:last-child { border-bottom: none; }
+.contact-row-label {
+  grid-area: label;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+.contact-row-val {
+  grid-area: val;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  color: var(--ink);
+  word-break: break-all;
+}
+.contact-row-val a:hover { color: var(--seal); }
+.sheet-mini-btn {
+  grid-area: act;
+  padding: 5px 11px;
+  border: 1px solid var(--rule);
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.sheet-mini-btn:hover {
+  border-color: var(--seal);
+  color: var(--seal);
+}
+@media (max-width: 600px) {
+  .contact-sheet-grid { grid-template-columns: 1fr; }
+  .contact-qr-col { border-right: none; border-bottom: 1px solid var(--rule); }
+}
