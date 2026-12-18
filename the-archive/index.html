@@ -2,29 +2,63 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Archive · 藏经阁 — MindAxis 灵枢</title>
+  <meta name="description" content="The Archive（藏经阁）是 MindAxis（灵枢）旗下的本地优先知识检索与带出处问答桌面应用，内置 SQLite FTS5 与 sqlite-vec，支持版本快照、逐字引文校验与炼丹炉本机只读 MCP 配对。" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
-  <link rel="stylesheet" href="../styles.css?v=20261214" />
+  <link rel="stylesheet" href="../styles.css?v=20261218" />
 </head>
 <body>
   <div class="frame">
     <header class="masthead">
-      <a href="../" class="masthead-brand"><img src="../assets/logo.svg" alt="MindAxis 灵枢 Logo" /><span class="brand-name">MindAxis</span><span class="brand-cn">/ 藏经阁</span></a>
-      <nav class="masthead-nav"><a href="../">← 灵枢总站</a><a href="../alchemy-furnace/">Alchemy Furnace</a><a href="../the-apothecary/">The Apothecary</a></nav>
-      <div class="masthead-actions"><button class="contact-nav-btn" type="button" data-contact-open>联系我</button><a class="gh-link" href="https://github.com/mindaxis-ai/the-archive" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>↗</span></a></div>
+      <a href="../" class="masthead-brand" aria-label="返回 MindAxis 灵枢首页">
+        <img src="../assets/logo.svg" alt="MindAxis 灵枢 Logo" />
+        <span class="brand-name">MindAxis</span>
+        <span class="brand-cn">/ 藏经阁</span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="组件导航">
+        <a href="../" data-i18n="nav.home">← 灵枢总站</a>
+        <a href="#lab" data-i18n="nav.lab">01 / 检索核验台</a>
+        <a href="#capabilities" data-i18n="nav.cap">02 / 核心能力</a>
+        <a href="#architecture" data-i18n="nav.arch">03 / 工程架构</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <button class="contact-nav-btn" type="button" data-contact-open data-i18n="nav.contact">联系我</button>
+        <button class="lang-btn" id="lang-toggle" type="button">EN</button>
+        <a class="gh-link" href="https://github.com/mindaxis-ai/the-archive" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </header>
-    <main>
+
+    <main id="top">
+      <!-- Dedicated Hero for The Archive -->
       <section class="hero">
         <div class="hero-main">
-          <div class="hero-kicker"><span class="seal-mark">组件 03</span><span>MINDAXIS COMPONENT · IN PLANNING</span></div>
-          <div><h1 class="hero-title"><em>The Archive</em></h1><div class="hero-cn-sub">藏经阁</div></div>
-          <p class="hero-lead">查询本地私有资料，并从回答里的每一处引用直接回到原文段落。不上传云端、不制造无源幻觉，让每一条结论都能被亲眼核验。</p>
+          <div class="hero-kicker">
+            <span class="seal-mark">组件 03</span>
+            <span data-i18n="hero.kicker">MINDAXIS COMPONENT 03 · DESKTOP PREVIEW · LOCAL-FIRST</span>
+          </div>
+
+          <div>
+            <h1 class="hero-title" data-i18n-html="hero.title"><em>The Archive</em></h1>
+            <div class="hero-cn-sub">藏经阁</div>
+          </div>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            向本地资料提问，点开引用核对原文。基于 Wails 2 与单文件 SQLite（FTS5 + sqlite-vec），支持本地文档版本快照、混合检索、逐字引文校验问答，以及面向炼丹炉的本机只读 MCP 配对。外部模型与共享默认关闭。
+          </p>
+
           <div class="hero-actions">
-            <a class="btn btn-ink" href="https://github.com/mindaxis-ai/the-archive" target="_blank" rel="noopener noreferrer">查看 GitHub 仓库 ↗</a>
-            <a class="btn btn-outline" href="../">返回灵枢总站</a>
+            <a class="btn btn-ink" href="https://github.com/mindaxis-ai/the-archive/blob/main/docs/quickstart.zh.md" target="_blank" rel="noopener noreferrer" data-i18n="hero.quickstart">桌面体验版指南 (v0.2.0) →</a>
+            <a class="btn btn-outline" href="https://github.com/mindaxis-ai/the-archive" target="_blank" rel="noopener noreferrer" data-i18n="hero.source">查看源码 ↗</a>
           </div>
         </div>
+
         <aside class="hero-aside">
           <div class="aside-logo-stage">
             <div class="component-stage-wrap">
@@ -33,23 +67,223 @@
             </div>
             <div class="aside-caption">
               <span>THE ARCHIVE</span>
-              <span>03 / IN PLANNING</span>
+              <span>03 / PREVIEW v0.2.0</span>
             </div>
           </div>
           <div class="aside-meta">
-            <div class="meta-row"><span>STATUS</span><span>In Planning</span></div>
-            <div class="meta-row"><span>COLLECTIVE</span><span>MindAxis 灵枢</span></div>
-            <div class="meta-row"><span>PRINCIPLE</span><span>Local-First · Verifiable</span></div>
+            <div class="meta-row"><span>STATUS</span><span>Desktop Preview · v0.2.0</span></div>
+            <div class="meta-row"><span>RUNTIME</span><span>Go · Wails 2 · React 19</span></div>
+            <div class="meta-row"><span>STORAGE</span><span>library.sqlite (FTS5 + vec0)</span></div>
+            <div class="meta-row"><span>TARGET</span><span>Apple Silicon macOS (Source)</span></div>
           </div>
         </aside>
       </section>
-      <div class="section-bar"><div class="section-bar-left"><span class="sec-num">01</span><h2 class="sec-heading">核心流程 · Workflow</h2></div><span class="sec-note">3-STAGE PIPELINE</span></div>
-      <section class="index-table"><article class="index-row"><span class="row-num">01</span><h3 class="row-title">本地资料私密索引</h3><p class="row-desc">直接索引本机 Markdown、文档与技术笔记，全部切片与索引保存在本地。</p><span class="row-spec">LOCAL INDEXING</span></article><article class="index-row"><span class="row-num">02</span><h3 class="row-title">显式引用生成</h3><p class="row-desc">回答问题时严格锚定检索到的本地段落并输出编号引用，区分文档事实与模型推演。</p><span class="row-spec">VISIBLE SOURCES</span></article><article class="index-row"><span class="row-num">03</span><h3 class="row-title">一键回溯原文</h3><p class="row-desc">点击任意引用编号即可直接展开对应的原文出处与上下文行号，快速核对细节。</p><span class="row-spec">PASSAGE JUMP</span></article></section>
-      <div class="section-bar"><div class="section-bar-left"><span class="sec-num">→</span><h2 class="sec-heading">浏览灵枢其他组件</h2></div><a href="../" class="sec-back-link">返回 MindAxis 灵枢首页 →</a></div>
-      <section class="eco-grid eco-grid-2"><article class="eco-cell"><div><div class="eco-head"><div class="eco-status live">01 / ACTIVE</div><img class="eco-mark" src="../assets/alchemy-furnace.svg" alt="Alchemy Furnace 炼丹炉矢量徽章" /></div><div class="eco-title">Alchemy Furnace</div><div class="eco-cn">炼丹炉</div><p class="eco-desc">组合、运行并观测可复用的 AI Skill 与 Agent 人格。</p></div><a class="eco-link" href="../alchemy-furnace/"><span>了解炼丹炉</span><span>→</span></a></article><article class="eco-cell"><div><div class="eco-head"><div class="eco-status">02 / IN PLANNING</div><img class="eco-mark" src="../assets/the-apothecary.svg" alt="The Apothecary 百草堂矢量徽章" /></div><div class="eco-title">The Apothecary</div><div class="eco-cn">百草堂</div><p class="eco-desc">准备行为数据集，在本地微调模型并验证行为差异。</p></div><a class="eco-link" href="../the-apothecary/"><span>了解百草堂</span><span>→</span></a></article></section>
+
+      <!-- 01. Interactive Archive Retrieval & Citation Lab -->
+      <div class="section-bar" id="lab">
+        <div class="section-bar-left">
+          <span class="sec-num">01</span>
+          <h2 class="sec-heading" data-i18n="lab.heading">检索核验台 · 混合检索与原文引证</h2>
+        </div>
+        <span class="sec-note" data-i18n="lab.note">CLICK CITATIONS TO INSPECT VERSIONED SOURCE PASSAGES</span>
+      </div>
+
+      <section class="lab-grid">
+        <div class="lab-controls">
+          <div class="control-block">
+            <div class="micro-label" data-i18n="lab.presets">MODES / 核验场景</div>
+            <div class="specimen-list" id="preset-list"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="micro-label" data-i18n="lab.channels">PIPELINE / 通道状态</div>
+            <div class="archive-channel-list" id="channel-list"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="micro-label" data-i18n="lab.audit">AUDIT LOG / 核验观测</div>
+            <p class="tension-note" id="audit-text"></p>
+          </div>
+        </div>
+
+        <div class="lab-transcript">
+          <div class="transcript-head">
+            <div>
+              <div class="transcript-title" id="scene-name"></div>
+              <div class="transcript-lineage" id="scene-lineage"></div>
+            </div>
+            <div class="trait-list" id="trait-pills"></div>
+          </div>
+
+          <div class="transcript-body" id="archive-stream"></div>
+
+          <div class="transcript-foot">
+            <span class="micro-label prompt-prefix" data-i18n="lab.promptLabel">EVIDENCE:</span>
+            <div id="evidence-chips" class="topic-chips"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. 6 Core Capabilities -->
+      <div class="section-bar" id="capabilities">
+        <div class="section-bar-left">
+          <span class="sec-num">02</span>
+          <h2 class="sec-heading" data-i18n="cap.heading">核心能力 · 6 项本地知识溯源原语</h2>
+        </div>
+        <span class="sec-note">THE ARCHIVE PRIMITIVES</span>
+      </div>
+
+      <section class="index-table">
+        <article class="index-row">
+          <span class="row-num">01</span>
+          <h3 class="row-title" data-i18n="cap.c1.t">本地藏书与版本快照</h3>
+          <p class="row-desc" data-i18n="cap.c1.d">导入 UTF-8 Markdown、TXT 与文字 PDF（借助 pdftotext），保留标题路径、行号与物理页号；重新读取仅在内容变化时生成新快照，随时切换历史版本对照，不改动原始文件。</p>
+          <span class="row-spec">MD · TXT · PDF<br />VERSION SNAPSHOTS</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">02</span>
+          <h3 class="row-title" data-i18n="cap.c2.t">FTS5 + sqlite-vec 混合检索</h3>
+          <p class="row-desc" data-i18n="cap.c2.d">单文件 library.sqlite 内置 SQLite FTS5 全文检索（BM25）与 sqlite-vec 嵌入式余弦向量索引。支持关键词、离线混合与语义混合三种模式，通过 RRF 融合排序并支持前 12 条可选重排。</p>
+          <span class="row-spec">BM25 + VEC0 KNN<br />RRF FUSION</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">03</span>
+          <h3 class="row-title" data-i18n="cap.c3.t">带出处问答与逐字引文校验</h3>
+          <p class="row-desc" data-i18n="cap.c3.d">默认离线直接摘录原文，不调用生成模型；授权模型后，每条结论都必须附带有效片段编号与逐字引文并经程序校验，点开即可定位原文上下文，依据不足时明确拒答。</p>
+          <span class="row-spec">GROUNDED Q&amp;A<br />VERBATIM VERIFIER</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">04</span>
+          <h3 class="row-title" data-i18n="cap.c4.t">可选模型接入 · 默认离线</h3>
+          <p class="row-desc" data-i18n="cap.c4.d">外部接口默认全部关闭，密钥仅在本次运行期保留。按需连接局域网 LM Studio 或阿里云百炼，向量、重排与问答分别独立授权，建向量前显式确认发送端点。</p>
+          <span class="row-spec">OPT-IN MODELS<br />LM STUDIO · BAILIAN</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">05</span>
+          <h3 class="row-title" data-i18n="cap.c5.t">炼丹炉本机只读 MCP 配对</h3>
+          <p class="row-desc" data-i18n="cap.c5.d">通过 127.0.0.1 回环地址与临时 Bearer 令牌向炼丹炉开放 archive_search 与 archive_read 只读工具。按文档当前版本单次授权、支持一键撤销，证据编号可粘贴回藏经阁直接定位原文。</p>
+          <span class="row-spec">LOOPBACK MCP<br />ARCHIVE_SEARCH · READ</span>
+        </article>
+
+        <article class="index-row">
+          <span class="row-num">06</span>
+          <h3 class="row-title" data-i18n="cap.c6.t">单文件存储与安全更新</h3>
+          <p class="row-desc" data-i18n="cap.c6.d">文档快照、词法索引与向量统一沉淀在本地单文件 SQLite 中，不依赖 Docker 或云数据库；内置「关于」面板，支持手动触发 GitHub Releases 版本检查与 SHA256 校验更新。</p>
+          <span class="row-spec">SINGLE SQLITE FILE<br />SHA256 AUTO-UPDATE</span>
+        </article>
+      </section>
+
+      <!-- 03. Architecture & Spec -->
+      <div class="section-bar" id="architecture">
+        <div class="section-bar-left">
+          <span class="sec-num">03</span>
+          <h2 class="sec-heading" data-i18n="arch.heading">工程架构与配对契约</h2>
+        </div>
+        <span class="sec-note">GO / WAILS 2 / REACT 19 / SQLITE</span>
+      </div>
+
+      <section class="arch-split">
+        <div class="arch-stack">
+          <div class="arch-tier">
+            <span class="tier-idx">L1</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l1.t">Desktop UI</div>
+              <div class="tier-desc" data-i18n="arch.l1.d">我的藏书与版本快照阅读器、混合检索与带出处问答、模型授权与炼丹炉配对面板</div>
+            </div>
+            <span class="tier-tech">React 19 · TS</span>
+          </div>
+          <div class="arch-tier">
+            <span class="tier-idx">L2</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l2.t">Go Core Engine</div>
+              <div class="tier-desc" data-i18n="arch.l2.d">文档分段解析、BM25 + KNN + RRF 融合检索、逐字引文校验、回环 MCP 服务与 SHA256 更新器</div>
+            </div>
+            <span class="tier-tech">Go · Wails 2</span>
+          </div>
+          <div class="arch-tier">
+            <span class="tier-idx">L3</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l3.t">Local Single-File Storage</div>
+              <div class="tier-desc" data-i18n="arch.l3.d">library.sqlite 统一承载 docs/blocks 版本快照、SQLite FTS5 词法表与 sqlite-vec vec0 向量索引</div>
+            </div>
+            <span class="tier-tech">FTS5 · sqlite-vec</span>
+          </div>
+          <div class="arch-tier">
+            <span class="tier-idx">L4</span>
+            <div>
+              <div class="tier-title" data-i18n="arch.l4.t">Optional Integrations</div>
+              <div class="tier-desc" data-i18n="arch.l4.d">默认关闭；按需授权 LM Studio / 阿里云百炼模型接口、炼丹炉本机 MCP 与 GitHub Releases</div>
+            </div>
+            <span class="tier-tech">Opt-In · Local</span>
+          </div>
+        </div>
+
+        <div class="code-monolith">
+          <div class="code-bar">
+            <div class="code-tabs" role="tablist">
+              <button class="code-tab active" data-tab="mcp" type="button">mcp-tools.json</button>
+              <button class="code-tab" data-tab="quickstart" type="button">quickstart.sh</button>
+            </div>
+            <button class="copy-btn" id="copy-code-btn" type="button">COPY</button>
+          </div>
+          <pre class="code-pre" id="code-body"></pre>
+        </div>
+      </section>
+
+      <!-- Sibling Components Navigation -->
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="sec-num">→</span>
+          <h2 class="sec-heading" data-i18n="siblings.heading">浏览灵枢其他组件</h2>
+        </div>
+        <a href="../" class="sec-back-link" data-i18n="siblings.back">返回 MindAxis 灵枢首页 →</a>
+      </div>
+
+      <section class="eco-grid eco-grid-2">
+        <article class="eco-cell">
+          <div>
+            <div class="eco-head">
+              <div class="eco-status live">01 / ACTIVE</div>
+              <img class="eco-mark" src="../assets/alchemy-furnace.svg" alt="Alchemy Furnace 炼丹炉矢量徽章" />
+            </div>
+            <div class="eco-title">Alchemy Furnace</div>
+            <div class="eco-cn">炼丹炉</div>
+            <p class="eco-desc" data-i18n="siblings.furnace">组合、运行并观测可复用的 AI Skill 与 Agent 人格，可通过本机 MCP 只读调用藏经阁证据。</p>
+          </div>
+          <a class="eco-link" href="../alchemy-furnace/"><span data-i18n="siblings.furnaceLink">了解炼丹炉</span><span>→</span></a>
+        </article>
+
+        <article class="eco-cell">
+          <div>
+            <div class="eco-head">
+              <div class="eco-status">02 / IN PLANNING</div>
+              <img class="eco-mark" src="../assets/the-apothecary.svg" alt="The Apothecary 百草堂矢量徽章" />
+            </div>
+            <div class="eco-title">The Apothecary</div>
+            <div class="eco-cn">百草堂</div>
+            <p class="eco-desc" data-i18n="siblings.apothecary">准备行为数据集，在本地微调模型并验证微调前后的行为差异。</p>
+          </div>
+          <a class="eco-link" href="../the-apothecary/"><span data-i18n="siblings.apothecaryLink">了解百草堂</span><span>→</span></a>
+        </article>
+      </section>
     </main>
-    <footer><div class="colophon-bar"><span>© 2026 MindAxis (灵枢) · The Archive</span><span><a href="../">灵枢首页</a> · <a href="https://github.com/yusanwen-code" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></div></footer>
+
+    <footer>
+      <div class="colophon-bar">
+        <span>© 2026 MindAxis (灵枢) · The Archive</span>
+        <span>
+          <a href="../" data-i18n="footer.home">灵枢首页</a> ·
+          <a href="https://github.com/mindaxis-ai/the-archive" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </span>
+      </div>
+    </footer>
   </div>
+
+  <script src="archive.js?v=20261218" charset="UTF-8"></script>
   <script src="../assets/contact.js?v=20261215" charset="UTF-8"></script>
 </body>
 </html>

@@ -20,7 +20,7 @@
       "suite.m2.desc":
         "准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。",
       "suite.m3.desc":
-        "面向本地私有文档的知识检索与问答组件，每一条回答都附带可见来源，点击引用即可直接回溯到原文段落进行核验。",
+        "桌面体验版已就绪。基于单文件 SQLite（FTS5 + sqlite-vec）实现本地文档版本快照、混合检索、逐字引文校验问答，以及面向炼丹炉的本机只读 MCP 配对。",
       "play.heading": "组件交互视窗 · Suite Inspector",
       "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
       "play.moduleLabel": "MODULES / 选择灵枢组件",
@@ -74,7 +74,7 @@
       "suite.m2.desc":
         "Prepare behaviour datasets, fine-tune local models, and verify what they learned against held-out samples and base models.",
       "suite.m3.desc":
-        "Consult your local knowledge base with visible sources—every answer links directly back to the exact passages behind it.",
+        "Desktop Preview (v0.2.0). Single-file SQLite (FTS5 + sqlite-vec) for versioned local snapshots, hybrid retrieval, verbatim-verified Q&A, and read-only MCP pairing with Alchemy Furnace.",
       "play.heading": "Suite Inspector · Interactive Component Preview",
       "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
       "play.moduleLabel": "MODULES",
@@ -195,29 +195,29 @@
     },
     {
       id: "the-archive",
-      code: "03 / PLANNING",
+      code: "03 / PREVIEW",
       title: { zh: "The Archive · 藏经阁", en: "The Archive" },
-      sub: { zh: "本地文档检索与可点击原文引用溯源", en: "Local knowledge with visible passage citations" },
+      sub: { zh: "单文件 FTS5 + sqlite-vec 混合检索与本机 MCP", en: "FTS5 + sqlite-vec hybrid search & local MCP" },
       showSlider: false,
-      lineage: "mindaxis-ai/the-archive · index://local-docs (142 files)",
+      lineage: "mindaxis-ai/the-archive · library.sqlite (FTS5 + vec0 · v0.2.0)",
       traits: {
-        zh: ["本地索引", "原文级引用", "零云端上传"],
-        en: ["Local Index", "Passage Citations", "Zero Cloud Upload"]
+        zh: ["版本快照", "逐字引文校验", "炼丹炉 MCP"],
+        en: ["Version Snapshots", "Verbatim Verifier", "Furnace MCP"]
       },
       conflict: {
         mid: {
-          zh: "引用核验通过：回答中的 2 处断言均已精确锚定到本地 Markdown 原文行号，可一键跳转对照原始段落。",
-          en: "Citation audit passed: 2/2 claims anchored to exact local document passages for direct inspection."
+          zh: "核验通过：FTS5 + sqlite-vec 混合召回 2 条当前快照（rev2）原文，已排除旧版 rev1 草案，支持一键回溯行号或经 127.0.0.1 MCP 只读供给炼丹炉。",
+          en: "Audit passed: FTS5 + sqlite-vec recalled 2 passages from active rev2 (excluding superseded rev1), with direct line jump and read-only 127.0.0.1 MCP access for Alchemy Furnace."
         }
       },
       topics: [
         {
-          label: { zh: "检索本地架构文档", en: "Query local architecture docs" },
-          user: { zh: "我们的本地密钥与历史记录是如何保证不离开本机的？", en: "How do our local keys and lineage logs stay strictly on-device?" },
+          label: { zh: "核对《送审手册》三审材料", en: "Verify third-review requirements" },
+          user: { zh: "三审需要提交什么材料？", en: "What materials are required for the third review?" },
           reply: {
             mid: {
-              zh: "全部会话、配方版本与索引均存储在本地 SQLite 数据库中 [1]，第三方模型 API Key 采用本机加密存储，仅在发起用户配置的推理请求时于内存中解密 [2]。\n\n来源溯源：\n[1] docs/architecture.md §2.1 (L18-L29)\n[2] docs/security-vault.md §1.3 (L42-L55)",
-              en: "All conversations, recipe revisions, and indices reside in local SQLite [1]. API keys are encrypted on disk and decrypted in memory only when calling user-configured endpoints [2].\n\nSources:\n[1] docs/architecture.md §2.1 (L18-L29)\n[2] docs/security-vault.md §1.3 (L42-L55)"
+              zh: "根据《送审手册》当前快照（rev2），三审须附二校清样（含签字页）[E1]，并提交一校与二校修改记录及引用来源核对单 [E2]。\n\n原文溯源（逐字校验通过）：\n[E1] 送审手册.md · rev2 · L7 (ev_rev2_b07)\n[E2] 送审手册.md · rev2 · L9 (ev_rev2_b09)",
+              en: "Per the active snapshot (rev2) of submission-manual.md, third review requires the second-proof galley with sign-off sheet [E1] and revision logs with source checklist [E2].\n\nVerified Sources:\n[E1] submission-manual.md · rev2 · L7 (ev_rev2_b07)\n[E2] submission-manual.md · rev2 · L9 (ev_rev2_b09)"
             }
           }
         }
@@ -248,13 +248,13 @@
 
     archive: `<span class="tok-c"># 03 · mindaxis-ai/the-archive</span>
 <span class="tok-k">component:</span> <span class="tok-s">"The Archive"</span>
-<span class="tok-k">status:</span>    <span class="tok-s">"in-planning"</span>
-<span class="tok-k">purpose:</span>   <span class="tok-s">"Consult local knowledge with visible sources &amp; citations"</span>
+<span class="tok-k">status:</span>    <span class="tok-s">"desktop-preview (v0.2.0)"</span>
+<span class="tok-k">storage:</span>   <span class="tok-s">"library.sqlite (SQLite FTS5 + sqlite-vec)"</span>
 
 <span class="tok-k">pipeline:</span>
-  - <span class="tok-s">"Index local Markdown, PDFs, and notes privately"</span>
-  - <span class="tok-s">"Answer queries with explicit passage-level citations"</span>
-  - <span class="tok-s">"Jump directly from every claim back to source text"</span>`
+  - <span class="tok-s">"Versioned local snapshots for MD, TXT, and text PDF"</span>
+  - <span class="tok-s">"Hybrid retrieval (BM25 + vec0 KNN + RRF) &amp; verbatim citation checks"</span>
+  - <span class="tok-s">"Read-only loopback MCP bridge (archive_search / archive_read)"</span>`
   };
 
   let activeModuleIdx = 0;
