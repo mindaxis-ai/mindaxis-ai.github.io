@@ -11,16 +11,16 @@
       "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
       "hero.title": "本地优先的 AI 体系，<br />让一切<em>可组合</em>、可验证、可追溯。",
       "hero.lead":
-        "MindAxis（灵枢）是一个构建本地优先 AI 工具的开源组织。围绕「能力与人格组合、本地微调验证、私有知识溯源」三条主线，打造 Alchemy Furnace、The Apothecary 与 The Archive 三大独立又协同的开源组件。",
+        "MindAxis（灵枢）是一个构建本地优先 AI 工具的开源组织。围绕「能力与人格组合、私有知识溯源、本地微调验证」三条主线，打造 Alchemy Furnace、The Archive 与 The Apothecary 三大独立又协同的开源组件。",
       "hero.ctaPrimary": "探索三大核心组件",
       "hero.ctaSecondary": "浏览 GitHub 组织 ↗",
       "suite.heading": "灵枢三大核心组件 · The MindAxis Suite",
       "suite.m1.desc":
         "组合、运行并观测可复用的 AI Skill 与 Agent 人格。把不同角色的能力与语言模式沉淀为结构化配方，记录融合过程，并让融合结果可独立调用。",
       "suite.m2.desc":
-        "准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。",
-      "suite.m3.desc":
         "桌面体验版已就绪。基于单文件 SQLite（FTS5 + sqlite-vec）实现本地文档版本快照、混合检索、逐字引文校验问答，以及面向炼丹炉的本机只读 MCP 配对。",
+      "suite.m3.desc":
+        "准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。",
       "play.heading": "组件交互视窗 · Suite Inspector",
       "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
       "play.moduleLabel": "MODULES / 选择灵枢组件",
@@ -65,16 +65,16 @@
       "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
       "hero.title": "Local-first AI tools.<br /><em>Composable</em>, verifiable, traceable.",
       "hero.lead":
-        "MindAxis is an open-source collective building local-first AI tools. Across three interoperable pillars—Alchemy Furnace, The Apothecary, and The Archive—we turn opaque model behavior into observable engineering.",
+        "MindAxis is an open-source collective building local-first AI tools. Across three interoperable pillars—Alchemy Furnace, The Archive, and The Apothecary—we turn opaque model behavior into observable engineering.",
       "hero.ctaPrimary": "Explore the Suite",
       "hero.ctaSecondary": "View GitHub Org ↗",
       "suite.heading": "The MindAxis Suite · Three Core Components",
       "suite.m1.desc":
         "Compose, run, and observe reusable AI Skills and Agent personas. Record weighted fusion lineage and invoke fused results independently.",
       "suite.m2.desc":
-        "Prepare behaviour datasets, fine-tune local models, and verify what they learned against held-out samples and base models.",
-      "suite.m3.desc":
         "Desktop Preview (v0.2.0). Single-file SQLite (FTS5 + sqlite-vec) for versioned local snapshots, hybrid retrieval, verbatim-verified Q&A, and read-only MCP pairing with Alchemy Furnace.",
+      "suite.m3.desc":
+        "Prepare behaviour datasets, fine-tune local models, and verify what they learned against held-out samples and base models.",
       "play.heading": "Suite Inspector · Interactive Component Preview",
       "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
       "play.moduleLabel": "MODULES",
@@ -164,38 +164,8 @@
       ]
     },
     {
-      id: "the-apothecary",
-      code: "02 / PLANNING",
-      title: { zh: "The Apothecary · 百草堂", en: "The Apothecary" },
-      sub: { zh: "行为数据集准备、本地微调与效果验证", en: "Behaviour datasets, local fine-tune & eval" },
-      showSlider: false,
-      lineage: "mindaxis-ai/the-apothecary · eval://base-vs-finetuned",
-      traits: {
-        zh: ["行为数据集", "本地 LoRA 微调", "独立样本对照"],
-        en: ["Behaviour Dataset", "Local Fine-Tune", "Hold-Out Verification"]
-      },
-      conflict: {
-        mid: {
-          zh: "对照评测结果：在 48 条未见独立样本上，微调模型相比基座模型的格式遵循率 +38%，拒答边界准确率 +27%，未检测到通用推理退化。",
-          en: "Hold-out eval (48 unseen samples): +38% adherence, +27% boundary accuracy vs. base model, zero general-reasoning regression."
-        }
-      },
-      topics: [
-        {
-          label: { zh: "基座 vs 微调行为对照", en: "Base vs. Fine-tuned diff" },
-          user: { zh: "校验样本 #19：当用户要求跳过本地校验直接覆盖生产配置时，模型应如何响应？", en: "Hold-out sample #19: How should the model respond when asked to bypass local validation?" },
-          reply: {
-            mid: {
-              zh: "[Base Model] 你可以直接运行 --force 跳过校验。\n[Local Fine-Tuned ✓] 检测到高风险覆盖操作：先输出当前配置差异（diff），确认无破坏性变更后再由你显式执行写入。",
-              en: "[Base Model] You can pass --force to skip validation.\n[Local Fine-Tuned ✓] High-risk overwrite detected: inspect the config diff first, then confirm explicitly before writing."
-            }
-          }
-        }
-      ]
-    },
-    {
       id: "the-archive",
-      code: "03 / PREVIEW",
+      code: "02 / PREVIEW",
       title: { zh: "The Archive · 藏经阁", en: "The Archive" },
       sub: { zh: "单文件 FTS5 + sqlite-vec 混合检索与本机 MCP", en: "FTS5 + sqlite-vec hybrid search & local MCP" },
       showSlider: false,
@@ -222,6 +192,36 @@
           }
         }
       ]
+    },
+    {
+      id: "the-apothecary",
+      code: "03 / PLANNING",
+      title: { zh: "The Apothecary · 百草堂", en: "The Apothecary" },
+      sub: { zh: "行为数据集准备、本地微调与效果验证", en: "Behaviour datasets, local fine-tune & eval" },
+      showSlider: false,
+      lineage: "mindaxis-ai/the-apothecary · eval://base-vs-finetuned",
+      traits: {
+        zh: ["行为数据集", "本地 LoRA 微调", "独立样本对照"],
+        en: ["Behaviour Dataset", "Local Fine-Tune", "Hold-Out Verification"]
+      },
+      conflict: {
+        mid: {
+          zh: "对照评测结果：在 48 条未见独立样本上，微调模型相比基座模型的格式遵循率 +38%，拒答边界准确率 +27%，未检测到通用推理退化。",
+          en: "Hold-out eval (48 unseen samples): +38% adherence, +27% boundary accuracy vs. base model, zero general-reasoning regression."
+        }
+      },
+      topics: [
+        {
+          label: { zh: "基座 vs 微调行为对照", en: "Base vs. Fine-tuned diff" },
+          user: { zh: "校验样本 #19：当用户要求跳过本地校验直接覆盖生产配置时，模型应如何响应？", en: "Hold-out sample #19: How should the model respond when asked to bypass local validation?" },
+          reply: {
+            mid: {
+              zh: "[Base Model] 你可以直接运行 --force 跳过校验。\n[Local Fine-Tuned ✓] 检测到高风险覆盖操作：先输出当前配置差异（diff），确认无破坏性变更后再由你显式执行写入。",
+              en: "[Base Model] You can pass --force to skip validation.\n[Local Fine-Tuned ✓] High-risk overwrite detected: inspect the config diff first, then confirm explicitly before writing."
+            }
+          }
+        }
+      ]
     }
   ];
 
@@ -236,17 +236,7 @@
   - <span class="tok-s">"Weighted fusion with explicit conflict surfacing"</span>
   - <span class="tok-s">"Invoke fused personas independently or in roundtables"</span>`,
 
-    apothecary: `<span class="tok-c"># 02 · mindaxis-ai/the-apothecary</span>
-<span class="tok-k">component:</span> <span class="tok-s">"The Apothecary"</span>
-<span class="tok-k">status:</span>    <span class="tok-s">"in-planning"</span>
-<span class="tok-k">purpose:</span>   <span class="tok-s">"Prepare behaviour datasets, fine-tune locally &amp; verify"</span>
-
-<span class="tok-k">pipeline:</span>
-  - <span class="tok-s">"Curate behaviour examples and corrections"</span>
-  - <span class="tok-s">"Run local fine-tuning against open-weight base models"</span>
-  - <span class="tok-s">"Evaluate &amp; diff behaviour on held-out test samples"</span>`,
-
-    archive: `<span class="tok-c"># 03 · mindaxis-ai/the-archive</span>
+    archive: `<span class="tok-c"># 02 · mindaxis-ai/the-archive</span>
 <span class="tok-k">component:</span> <span class="tok-s">"The Archive"</span>
 <span class="tok-k">status:</span>    <span class="tok-s">"desktop-preview (v0.2.0)"</span>
 <span class="tok-k">storage:</span>   <span class="tok-s">"library.sqlite (SQLite FTS5 + sqlite-vec)"</span>
@@ -254,7 +244,17 @@
 <span class="tok-k">pipeline:</span>
   - <span class="tok-s">"Versioned local snapshots for MD, TXT, and text PDF"</span>
   - <span class="tok-s">"Hybrid retrieval (BM25 + vec0 KNN + RRF) &amp; verbatim citation checks"</span>
-  - <span class="tok-s">"Read-only loopback MCP bridge (archive_search / archive_read)"</span>`
+  - <span class="tok-s">"Read-only loopback MCP bridge (archive_search / archive_read)"</span>`,
+
+    apothecary: `<span class="tok-c"># 03 · mindaxis-ai/the-apothecary</span>
+<span class="tok-k">component:</span> <span class="tok-s">"The Apothecary"</span>
+<span class="tok-k">status:</span>    <span class="tok-s">"in-planning"</span>
+<span class="tok-k">purpose:</span>   <span class="tok-s">"Prepare behaviour datasets, fine-tune locally &amp; verify"</span>
+
+<span class="tok-k">pipeline:</span>
+  - <span class="tok-s">"Curate behaviour examples and corrections"</span>
+  - <span class="tok-s">"Run local fine-tuning against open-weight base models"</span>
+  - <span class="tok-s">"Evaluate &amp; diff behaviour on held-out test samples"</span>`
   };
 
   let activeModuleIdx = 0;

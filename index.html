@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MindAxis 灵枢 — 本地优先开源 AI 工具体系</title>
-  <meta name="description" content="MindAxis（灵枢）是一个专注本地优先 AI 工具的开源组织，旗下包含 Alchemy Furnace（炼丹炉）、The Apothecary 与 The Archive 三大核心组件。" />
+  <meta name="description" content="MindAxis（灵枢）是一个专注本地优先 AI 工具的开源组织，旗下包含 Alchemy Furnace（炼丹炉）、The Archive（藏经阁）与 The Apothecary（百草堂）三大核心组件。" />
   <meta property="og:title" content="MindAxis 灵枢 — Local-First Open Source AI Suite" />
   <meta property="og:description" content="本地优先的 AI 基础设施：能力组合、本地微调与可溯源知识检索。" />
   <meta property="og:url" content="https://mindaxis-ai.pages.dev" />
@@ -57,7 +57,7 @@
           </div>
 
           <p class="hero-lead" data-i18n="hero.lead">
-            MindAxis（灵枢）是一个构建本地优先 AI 工具的开源组织。围绕「能力与人格组合、本地微调验证、私有知识溯源」三条主线，打造 Alchemy Furnace、The Apothecary 与 The Archive 三大独立又协同的开源组件。
+            MindAxis（灵枢）是一个构建本地优先 AI 工具的开源组织。围绕「能力与人格组合、私有知识溯源、本地微调验证」三条主线，打造 Alchemy Furnace、The Archive 与 The Apothecary 三大独立又协同的开源组件。
           </p>
 
           <div class="hero-actions">
@@ -86,7 +86,7 @@
             </div>
             <div class="meta-row">
               <span>COMPONENTS</span>
-              <span>Furnace · Apothecary · Archive</span>
+              <span>Furnace · Archive · Apothecary</span>
             </div>
             <div class="meta-row">
               <span>PHILOSOPHY</span>
@@ -131,17 +131,17 @@
         <article class="eco-cell">
           <div>
             <div class="eco-head">
-              <div class="eco-status">02 / IN PLANNING · FINE-TUNING</div>
-              <img class="eco-mark" src="assets/the-apothecary.svg" alt="The Apothecary 百草堂矢量徽章" />
+              <div class="eco-status live">02 / PREVIEW · KNOWLEDGE</div>
+              <img class="eco-mark" src="assets/the-archive.svg" alt="The Archive 藏经阁矢量徽章" />
             </div>
-            <div class="eco-title">The Apothecary</div>
-            <div class="eco-cn">百草堂</div>
+            <div class="eco-title">The Archive</div>
+            <div class="eco-cn">藏经阁</div>
             <p class="eco-desc" data-i18n="suite.m2.desc">
-              准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。
+              桌面体验版已就绪。基于单文件 SQLite（FTS5 + sqlite-vec）实现本地文档版本快照、混合检索、逐字引文校验问答，以及面向炼丹炉的本机只读 MCP 配对。
             </p>
           </div>
-          <a class="eco-link" href="./the-apothecary/">
-            <span>了解百草堂</span>
+          <a class="eco-link" href="./the-archive/">
+            <span>了解藏经阁</span>
             <span>→</span>
           </a>
         </article>
@@ -149,17 +149,17 @@
         <article class="eco-cell">
           <div>
             <div class="eco-head">
-              <div class="eco-status live">03 / PREVIEW · KNOWLEDGE</div>
-              <img class="eco-mark" src="assets/the-archive.svg" alt="The Archive 藏经阁矢量徽章" />
+              <div class="eco-status">03 / IN PLANNING · FINE-TUNING</div>
+              <img class="eco-mark" src="assets/the-apothecary.svg" alt="The Apothecary 百草堂矢量徽章" />
             </div>
-            <div class="eco-title">The Archive</div>
-            <div class="eco-cn">藏经阁</div>
+            <div class="eco-title">The Apothecary</div>
+            <div class="eco-cn">百草堂</div>
             <p class="eco-desc" data-i18n="suite.m3.desc">
-              桌面体验版已就绪。基于单文件 SQLite（FTS5 + sqlite-vec）实现本地文档版本快照、混合检索、逐字引文校验问答，以及面向炼丹炉的本机只读 MCP 配对。
+              准备行为数据集，在本地微调模型，再用独立样本验证模型究竟学到了什么，直观对照本地微调模型与基座模型的行为差异。
             </p>
           </div>
-          <a class="eco-link" href="./the-archive/">
-            <span>了解藏经阁</span>
+          <a class="eco-link" href="./the-apothecary/">
+            <span>了解百草堂</span>
             <span>→</span>
           </a>
         </article>
@@ -322,8 +322,8 @@
           <div class="code-bar">
             <div class="code-tabs" role="tablist">
               <button class="code-tab active" data-tab="furnace" type="button">alchemy-furnace</button>
-              <button class="code-tab" data-tab="apothecary" type="button">the-apothecary</button>
               <button class="code-tab" data-tab="archive" type="button">the-archive</button>
+              <button class="code-tab" data-tab="apothecary" type="button">the-apothecary</button>
             </div>
             <button class="copy-btn" id="copy-code-btn" type="button">COPY</button>
           </div>
@@ -354,8 +354,8 @@
           <h4 data-i18n="footer.projects">Components</h4>
           <ul>
             <li><a href="./alchemy-furnace/">Alchemy Furnace</a></li>
-            <li><a href="./the-apothecary/">The Apothecary</a></li>
             <li><a href="./the-archive/">The Archive</a></li>
+            <li><a href="./the-apothecary/">The Apothecary</a></li>
           </ul>
         </div>
 
@@ -386,7 +386,7 @@
     </footer>
   </div>
 
-  <script src="app.js?v=20261218" charset="UTF-8"></script>
+  <script src="app.js?v=20261218b" charset="UTF-8"></script>
   <script src="assets/contact.js?v=20261215" charset="UTF-8"></script>
 </body>
 </html>
