@@ -56,7 +56,7 @@
         const prev = btn.textContent;
         try {
           await navigator.clipboard.writeText(btn.getAttribute("data-copy"));
-          btn.textContent = "已复制 ✓";
+          btn.textContent = document.documentElement.lang === "ja" ? "コピーしました ✓" : "已复制 ✓";
           setTimeout(() => (btn.textContent = prev), 1400);
         } catch (_) {}
       });
@@ -68,6 +68,17 @@
     const triggers = document.querySelectorAll("[data-contact-open]");
     if (!triggers.length) return;
     const modal = buildModal();
+    function localize() {
+      const ja = document.documentElement.lang === "ja";
+      modal.querySelector(".qr-card-head span").textContent = ja ? "CONTACT / お問い合わせ" : "CONTACT / 联系方式";
+      modal.querySelector("#contact-close").setAttribute("aria-label", ja ? "閉じる" : "关闭");
+      modal.querySelector(".qr-img").alt = ja ? "WeChat の QR コード" : "微信二维码";
+      modal.querySelector(".contact-qr-col button").textContent = ja ? "WeChat ID をコピー" : "复制微信号";
+      modal.querySelectorAll(".contact-row button").forEach(btn => btn.textContent = ja ? "コピー" : "复制");
+      modal.querySelector(".contact-row a.sheet-mini-btn").textContent = ja ? "開く" : "访问";
+    }
+    localize();
+    document.addEventListener("mindaxis:language", localize);
     triggers.forEach((el) => el.addEventListener("click", (e) => {
       e.preventDefault();
       modal.classList.add("open");

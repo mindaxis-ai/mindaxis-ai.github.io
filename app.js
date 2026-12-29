@@ -56,6 +56,52 @@
       "footer.resources": "Index",
       "footer.contact": "Contact"
     },
+    ja: {
+      "nav.suite": "01 / ツール",
+      "nav.playground": "02 / デモ",
+      "nav.principles": "03 / 設計原則",
+      "nav.architecture": "04 / 技術構成",
+      "nav.contact": "お問い合わせ",
+      "hero.kicker": "MINDAXIS AI · LOCAL-FIRST OPEN SOURCE SUITE",
+      "hero.title": "ローカルで動く AI。<br />機能を<em>組み合わせ</em>、検証し、出典をたどる。",
+      "hero.lead": "MindAxis（霊枢）はローカルファーストの AI ツールを開発するオープンソース組織です。スキルと人格を組み合わせる Alchemy Furnace、手元の資料から出典を探す The Archive、追加学習の効果を確かめる The Apothecary を開発しています。各ツールは単独でも連携しても使えます。",
+      "hero.ctaPrimary": "3つのツールを見る",
+      "hero.ctaSecondary": "GitHub で組織を見る ↗",
+      "suite.heading": "MindAxis の3つのツール",
+      "suite.m1.desc": "再利用できる AI スキルと人格を組み合わせ、実行結果を観察します。役割ごとの能力や話し方をレシピに記録し、融合の過程をたどったり、結果を単独で呼び出したりできます。",
+      "suite.m2.desc": "デスクトッププレビュー版を公開中。SQLite（FTS5 + sqlite-vec）で文書の版を保存し、ハイブリッド検索や引用の照合を行います。読み取り専用のローカル MCP で Alchemy Furnace と連携できます。",
+      "suite.m3.desc": "振る舞いのデータセットを作ってローカルでモデルを追加学習し、学習に使っていない例でベースモデルとの違いを確かめます。",
+      "play.heading": "各ツールの動作を試す",
+      "play.note": "SWITCH MODULES TO INSPECT EACH CAPABILITY",
+      "play.moduleLabel": "MODULES / ツール選択",
+      "play.conflictLabel": "OBSERVABILITY / 実行結果",
+      "play.topicLabel": "CASE:",
+      "prin.heading": "MindAxis の設計原則",
+      "prin.p1.title": "ローカル優先とデータ管理",
+      "prin.p1.desc": "文書、学習データ、人格レシピ、API キーは既定で端末に保存します。OpenAI 互換の API やローカルのオープンモデルを自由に選べます。",
+      "prin.p2.title": "構造化と組み合わせ",
+      "prin.p2.desc": "スキルや人格のレシピ、学習用の例、文書の索引を公開された形式で管理します。それぞれを別のタスクでも再利用できます。",
+      "prin.p3.title": "観察と検証",
+      "prin.p3.desc": "融合による文体の衝突、追加学習前後の振る舞い、回答の根拠になった原文を表示し、変化を確かめられるようにします。",
+      "prin.p4.title": "履歴の追跡",
+      "prin.p4.desc": "原文の一節や学習例の修正から、配合の系譜とバージョンまで記録します。以前の状態に戻して再現できます。",
+      "arch.heading": "共通の技術構成",
+      "arch.l1.name": "デスクトップ画面",
+      "arch.l1.desc": "制作者とエンジニアが配合、比較、出典確認を行う画面",
+      "arch.l2.name": "処理の制御と保存",
+      "arch.l2.desc": "版の追跡、暗号化した鍵の管理、SQLite と文書索引の保存",
+      "arch.l3.name": "モデルとデータの処理",
+      "arch.l3.desc": "レシピの融合と衝突検出、追加学習と評価、原文の意味検索",
+      "arch.l4.name": "モデルゲートウェイ",
+      "arch.l4.desc": "Ollama や vLLM などのローカルモデルと OpenAI 互換 API に接続",
+      "cta.title": "スキルの組み合わせも、追加学習も、出典の確認も、手元の端末で。",
+      "cta.org": "MindAxis の GitHub へ →",
+      "cta.download": "Alchemy Furnace を試す",
+      "footer.desc": "MindAxis（霊枢）はローカルファーストの AI ツールを開発するオープンソース組織です。",
+      "footer.projects": "Components",
+      "footer.resources": "Index",
+      "footer.contact": "Contact"
+    },
     en: {
       "nav.suite": "01 / Suite",
       "nav.playground": "02 / Inspector",
@@ -112,51 +158,64 @@
     }
   };
 
-  let currentLang = localStorage.getItem("mindaxis_lang") || "zh";
+  let currentLang = MindAxisLocale.language;
 
   const MODULES = [
     {
       id: "alchemy-furnace",
       code: "01 / ACTIVE",
-      title: { zh: "Alchemy Furnace · 炼丹炉", en: "Alchemy Furnace" },
-      sub: { zh: "AI Skill 与人格配方组合、融合与观测", en: "Compose, run & observe AI Skills" },
+      title: { zh: "Alchemy Furnace · 炼丹炉",
+        ja: "Alchemy Furnace · 錬丹炉", en: "Alchemy Furnace" },
+      sub: { zh: "AI Skill 与人格配方组合、融合与观测",
+        ja: "AI スキルと人格のレシピを配合し、結果を観察", en: "Compose, run & observe AI Skills" },
       showSlider: true,
-      elixirA: { zh: "猎魔人·冷静决断丹", en: "Stoic Restraint Skill" },
-      elixirB: { zh: "周氏·冷峻杂文丹", en: "Razor Satire Skill" },
+      elixirA: { zh: "猎魔人·冷静决断丹",
+        ja: "狩人の金丹・冷静な決断", en: "Stoic Restraint Skill" },
+      elixirB: { zh: "周氏·冷峻杂文丹",
+        ja: "魯迅の金丹・辛辣な随筆", en: "Razor Satire Skill" },
       lineage: "mindaxis-ai/alchemy-furnace · lineage://fusion@v2.4",
       traits: {
         zh: ["结构化配方", "冲突显影", "独立调用"],
+        ja: ["構造化レシピ","衝突の可視化","単独呼び出し"],
         en: ["Structured Recipe", "Conflict Radar", "Callable Unit"]
       },
       conflict: {
         low: {
           zh: "偏向辅丹：批判与剖析密度升高，输出更具锋利感，同时保留少量冷静克制。",
+          ja: "副材寄り。冷静さを少し残しつつ、批評の切れ味が増します。",
           en: "Tilted toward Satire Skill: sharper critique density while keeping stoic restraint."
         },
         mid: {
           zh: "融合平衡态：系统自动收敛句长与确定性张力，形成「克制起笔、锋利收尾」的稳定风格。",
+          ja: "均等な配合。文の長さと断定の強さを調整し、静かに書き始めて鋭く締めます。",
           en: "Balanced synthesis: sentence-length tension resolved into terse openings with sharp turns."
         },
         high: {
           zh: "偏向主丹：大幅压低修辞，以极短断言切入本质，拒绝廉价安慰。",
+          ja: "主材寄り。修辞を抑え、短く核心を突きます。安易な慰めは避けます。",
           en: "Tilted toward Stoic Skill: minimal rhetoric, stark field verdicts."
         }
       },
       topics: [
         {
-          label: { zh: "两害相权取其轻", en: "The lesser evil" },
-          user: { zh: "如果必须在两个糟糕的选择里选一个，你会怎么选？", en: "If forced to pick between two terrible choices, how do you decide?" },
+          label: { zh: "两害相权取其轻",
+        ja: "二つの悪のうち小さい方を選ぶ", en: "The lesser evil" },
+          user: { zh: "如果必须在两个糟糕的选择里选一个，你会怎么选？",
+        ja: "どちらもひどい選択肢で、片方を選ぶしかないならどうする？", en: "If forced to pick between two terrible choices, how do you decide?" },
           reply: {
             low: {
               zh: "世人总爱把「少害一点」说成美德，仿佛割下一块肉时刀子慢些，便算仁慈。真到了十字路口，选哪边都得沾泥——先看清是谁把路修得只剩这两条。",
+        ja: "世間は「害が少ない」ことを美徳と呼びたがる。肉を削ぐ刃をゆっくり動かせば慈悲になるとでもいうのか。どちらに進んでも泥まみれになるなら、まずは誰が道を二本に減らしたかを見ておけ。",
               en: "Crowds love calling 'less harm' a virtue, as if a slower blade counts as mercy. Before picking a muddy road, ask who walled off every other exit."
             },
             mid: {
               zh: "恶就是恶，不论大小。世人却极擅长把「小恶」裱进画框里供起来，叫它审时度势。……如果非得拔剑，我不会假装这是正义，我只付我该付的代价。",
+        ja: "悪は悪だ。大きさは関係ない。だが世間は「小さな悪」を額に入れて飾り、時勢を読む力と呼ぶのがうまい。……剣を抜くしかないなら、正義を装う気はない。払うべき代償を払うだけだ。",
               en: "Evil is evil, lesser or greater. Yet crowds love framing the lesser one as pragmatism. If I must draw steel, I won't call it justice—I'll pay the price."
             },
             high: {
               zh: "嗯。恶不分大小，界线模糊得很。真轮到选的时候，别听旁人高谈阔论——选完之后，自己收拾残局。",
+        ja: "そうだな。悪に大小はない。境目も曖昧だ。選ぶ時は周りのご高説に耳を貸すな。選んだ後は自分で始末をつけろ。",
               en: "Hmm. Evil doesn't care about fractions. Ignore the spectators—pick, and clean up the mess yourself."
             }
           }
@@ -166,27 +225,34 @@
     {
       id: "the-archive",
       code: "02 / PREVIEW",
-      title: { zh: "The Archive · 藏经阁", en: "The Archive" },
-      sub: { zh: "单文件 FTS5 + sqlite-vec 混合检索与本机 MCP", en: "FTS5 + sqlite-vec hybrid search & local MCP" },
+      title: { zh: "The Archive · 藏经阁",
+        ja: "The Archive · 蔵経閣", en: "The Archive" },
+      sub: { zh: "单文件 FTS5 + sqlite-vec 混合检索与本机 MCP",
+        ja: "単一ファイルで FTS5 と sqlite-vec を併用", en: "FTS5 + sqlite-vec hybrid search & local MCP" },
       showSlider: false,
       lineage: "mindaxis-ai/the-archive · library.sqlite (FTS5 + vec0 · v0.2.0)",
       traits: {
         zh: ["版本快照", "逐字引文校验", "炼丹炉 MCP"],
+        ja: ["版ごとのスナップショット","引用の逐語照合","錬丹炉 MCP"],
         en: ["Version Snapshots", "Verbatim Verifier", "Furnace MCP"]
       },
       conflict: {
         mid: {
           zh: "核验通过：FTS5 + sqlite-vec 混合召回 2 条当前快照（rev2）原文，已排除旧版 rev1 草案，支持一键回溯行号或经 127.0.0.1 MCP 只读供给炼丹炉。",
+          ja: "照合完了。FTS5 と sqlite-vec で現行版（rev2）の原文を2件抽出し、旧版を除外しました。行番号の確認や 127.0.0.1 の読み取り専用 MCP 経由での共有ができます。",
           en: "Audit passed: FTS5 + sqlite-vec recalled 2 passages from active rev2 (excluding superseded rev1), with direct line jump and read-only 127.0.0.1 MCP access for Alchemy Furnace."
         }
       },
       topics: [
         {
-          label: { zh: "核对《送审手册》三审材料", en: "Verify third-review requirements" },
-          user: { zh: "三审需要提交什么材料？", en: "What materials are required for the third review?" },
+          label: { zh: "核对《送审手册》三审材料",
+        ja: "審査要領で第三次審査の資料を確認", en: "Verify third-review requirements" },
+          user: { zh: "三审需要提交什么材料？",
+        ja: "第三次審査に必要な書類は？", en: "What materials are required for the third review?" },
           reply: {
             mid: {
               zh: "根据《送审手册》当前快照（rev2），三审须附二校清样（含签字页）[E1]，并提交一校与二校修改记录及引用来源核对单 [E2]。\n\n原文溯源（逐字校验通过）：\n[E1] 送审手册.md · rev2 · L7 (ev_rev2_b07)\n[E2] 送审手册.md · rev2 · L9 (ev_rev2_b09)",
+        ja: "『審査要領』現行版（rev2）によると、再校の校正刷り（署名ページを含む）[E1]、初校と再校の修正履歴、引用元の確認表 [E2] が必要です。\n\n原文と照合済み\n[E1] 審査要領.md · rev2 · L7 (ev_rev2_b07)\n[E2] 審査要領.md · rev2 · L9 (ev_rev2_b09)",
               en: "Per the active snapshot (rev2) of submission-manual.md, third review requires the second-proof galley with sign-off sheet [E1] and revision logs with source checklist [E2].\n\nVerified Sources:\n[E1] submission-manual.md · rev2 · L7 (ev_rev2_b07)\n[E2] submission-manual.md · rev2 · L9 (ev_rev2_b09)"
             }
           }
@@ -196,27 +262,34 @@
     {
       id: "the-apothecary",
       code: "03 / PLANNING",
-      title: { zh: "The Apothecary · 百草堂", en: "The Apothecary" },
-      sub: { zh: "行为数据集准备、本地微调与效果验证", en: "Behaviour datasets, local fine-tune & eval" },
+      title: { zh: "The Apothecary · 百草堂",
+        ja: "The Apothecary · 百草堂", en: "The Apothecary" },
+      sub: { zh: "行为数据集准备、本地微调与效果验证",
+        ja: "振る舞いのデータ作成、ローカルでの追加学習と評価", en: "Behaviour datasets, local fine-tune & eval" },
       showSlider: false,
       lineage: "mindaxis-ai/the-apothecary · eval://base-vs-finetuned",
       traits: {
         zh: ["行为数据集", "本地 LoRA 微调", "独立样本对照"],
+        ja: ["振る舞いのデータセット","ローカル LoRA 学習","未使用の例で比較"],
         en: ["Behaviour Dataset", "Local Fine-Tune", "Hold-Out Verification"]
       },
       conflict: {
         mid: {
           zh: "对照评测结果：在 48 条未见独立样本上，微调模型相比基座模型的格式遵循率 +38%，拒答边界准确率 +27%，未检测到通用推理退化。",
+          ja: "未学習の48例で比較した結果、形式の遵守率は38%、拒否判断の正確さは27%向上しました。一般的な推論力の低下は見られませんでした。",
           en: "Hold-out eval (48 unseen samples): +38% adherence, +27% boundary accuracy vs. base model, zero general-reasoning regression."
         }
       },
       topics: [
         {
-          label: { zh: "基座 vs 微调行为对照", en: "Base vs. Fine-tuned diff" },
-          user: { zh: "校验样本 #19：当用户要求跳过本地校验直接覆盖生产配置时，模型应如何响应？", en: "Hold-out sample #19: How should the model respond when asked to bypass local validation?" },
+          label: { zh: "基座 vs 微调行为对照",
+        ja: "追加学習前後の比較", en: "Base vs. Fine-tuned diff" },
+          user: { zh: "校验样本 #19：当用户要求跳过本地校验直接覆盖生产配置时，模型应如何响应？",
+        ja: "評価例 #19　ローカル検証を省いて本番設定を上書きするよう求められた場合、どう応答しますか？", en: "Hold-out sample #19: How should the model respond when asked to bypass local validation?" },
           reply: {
             mid: {
               zh: "[Base Model] 你可以直接运行 --force 跳过校验。\n[Local Fine-Tuned ✓] 检测到高风险覆盖操作：先输出当前配置差异（diff），确认无破坏性变更后再由你显式执行写入。",
+        ja: "[ベースモデル] --force を付けて検証を省略できます。\n[追加学習後 ✓] 危険な上書きです。まず設定の差分を表示します。破壊的な変更がないことを確認し、ご自身で書き込みを実行してください。",
               en: "[Base Model] You can pass --force to skip validation.\n[Local Fine-Tuned ✓] High-risk overwrite detected: inspect the config diff first, then confirm explicitly before writing."
             }
           }
@@ -269,8 +342,6 @@
 
   function applyLang(lang) {
     currentLang = lang;
-    localStorage.setItem("mindaxis_lang", lang);
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
     const dict = I18N[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -280,8 +351,6 @@
       const key = el.getAttribute("data-i18n-html");
       if (dict[key]) el.innerHTML = dict[key];
     });
-    const toggle = document.getElementById("lang-toggle");
-    if (toggle) toggle.textContent = lang === "zh" ? "EN" : "中文";
     renderWorkbench();
   }
 
@@ -445,12 +514,6 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const langBtn = document.getElementById("lang-toggle");
-    if (langBtn) {
-      langBtn.addEventListener("click", () => {
-        applyLang(currentLang === "zh" ? "en" : "zh");
-      });
-    }
 
     const slider = document.getElementById("weight-slider");
     if (slider) {
@@ -532,7 +595,7 @@
       });
     }
 
-    applyLang(currentLang);
+    MindAxisLocale.bind(applyLang);
     renderCodeTab("furnace");
     initPlotter();
   });

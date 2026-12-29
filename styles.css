@@ -1370,3 +1370,33 @@ a {
     padding-right: 14px;
   }
 }
+
+select.lang-btn { padding: 0 9px; cursor: pointer; font-family: inherit; }
+:lang(ja) .hero-lead, :lang(ja) .row-desc, :lang(ja) .eco-desc { line-break: strict; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .masthead-actions select.lang-btn { padding: 0 3px; font-size: 12px; }
+  html:lang(ja) .contact-nav-btn { padding-inline: 6px; }
+}
+.arch-split > *, .arch-tier > *, .lab-grid > *, .hero > * { min-width: 0; }
+.arch-tier, .hero-title, .hero-kicker, .section-bar, .transcript-body { overflow-wrap: anywhere; }
+@media (max-width: 1024px) {
+  .masthead { grid-template-columns: minmax(0, 1fr) auto; }
+}
+@media (max-width: 600px) {
+  .masthead-brand { padding: 0 10px; gap: 5px; }
+  .masthead-brand .brand-cn { display: none; }
+  .masthead-actions .gh-link { padding: 0 8px; }
+  .masthead-actions .contact-nav-btn { white-space: nowrap; padding: 0 6px; font-size: 12px; }
+  .arch-tier { grid-template-columns: 30px minmax(0, 1fr); padding: 20px; }
+  .tier-tech { grid-column: 2; }
+}
+@media (max-width: 374px) {
+  .masthead-brand .brand-name { display: none; }
+}
+@media (max-width: 480px) {
+  .code-bar { padding-inline: 12px; flex-wrap: wrap; gap: 8px; overflow-wrap: anywhere; }
+}
+html:lang(ja) .seal-mark { flex: none; white-space: nowrap; }
+@media (max-width: 480px) {
+  html:lang(ja) .hero-actions .btn { padding: 8px 12px; height: auto; min-height: 46px; text-wrap: balance; }
+}
