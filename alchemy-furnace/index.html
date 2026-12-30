@@ -7,7 +7,7 @@
   <title>Alchemy Furnace · 炼丹炉 — MindAxis 灵枢</title>
   <meta name="description" content="Alchemy Furnace（炼丹炉）是 MindAxis（灵枢）旗下的本地优先 AI 人格与 Skill 组合桌面工作台。" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
-  <link rel="stylesheet" href="../styles.css?v=ja1" />
+  <link rel="stylesheet" href="../styles.css?v=lang2" />
 </head>
 <body>
   <div class="frame">
@@ -27,7 +27,18 @@
 
       <div class="masthead-actions">
         <button class="contact-nav-btn" type="button" data-contact-open data-i18n="nav.contact">联系我</button>
-        <select class="lang-btn" id="lang-toggle" aria-label="Language"><option value="zh">中文</option><option value="en">EN</option><option value="ja">日本語</option></select>
+        <label class="language-picker">
+          <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65">
+            <circle cx="12" cy="12" r="9.5"/>
+            <ellipse cx="12" cy="12" rx="4.25" ry="9.5"/>
+            <path d="M2.5 12h19"/>
+          </svg>
+          <select class="lang-btn" id="lang-toggle" aria-label="Language">
+            <option value="zh">中文</option>
+            <option value="en">EN</option>
+            <option value="ja">日本語</option>
+          </select>
+        </label>
         <a class="gh-link" href="https://github.com/mindaxis-ai/alchemy-furnace" target="_blank" rel="noopener noreferrer">
           <span>GitHub</span>
           <span aria-hidden="true">↗</span>
